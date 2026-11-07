@@ -7,6 +7,3 @@
 
 (c) 2026
 Sedat Ariturk, Berke Kirogullari
-
-
-Press ENTER to begin

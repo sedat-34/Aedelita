@@ -1,4 +1,7 @@
 import io
 
-with io.open("art/test.txt", "r") as testfile:
-    print(testfile.read())
+def printImage(imagename):
+    with io.open(f"art/{imagename}.txt", "r") as testfile:
+        print(testfile.read())
+
+printImage("test")
