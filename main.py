@@ -5,3 +5,4 @@ def printImage(imagename):
         print(testfile.read())
 
 printImage("test")
+print("Hello testv2 peoples")
