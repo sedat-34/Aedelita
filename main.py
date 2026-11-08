@@ -9,5 +9,4 @@ printImage("test")
 
 playerchar = player.Player("Testname", 20, 5, 6, 7)
 playerchar.printStats()
-print("Hello from main")
-print("Hello testv2 peoples")
+print("Allocate your points:")
