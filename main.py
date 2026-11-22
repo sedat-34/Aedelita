@@ -3,4 +3,4 @@ import player
 playerchar = player.Player("Testname", 20, 5, 6, 7)
 playerchar.printStats()
 print("Allocate your points:")
-print("67")
+print("Pirate Token get!!!")
