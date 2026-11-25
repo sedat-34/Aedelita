@@ -1,6 +1,7 @@
 class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
-    def __init__(self, rooms = []):
+    def __init__(self, rooms = {}, currentRoomKey = "Test Room"):
         self.rooms = rooms
+        self.currentRoomKey = currentRoomKey
 
     def parseCommand(self, command, player):
         command = command.upper() #Hepsini büyük harf yap. "insPEcT sIgn" -> "INSPECT SIGN"
@@ -8,27 +9,24 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
         #TODO: Komutlar kesinleşince tam akışı al.
         match command[0]:
             case "WALK":
-                print("You walked around the test room!")
+                print(f"You walked around in {self.rooms[self.currentRoomKey].name}!")
+                print(f"You saw the following:")
+                self.rooms[self.currentRoomKey].walk()
                 #Rastgele encounter mekaniği ekle?
             
             case "INTERACT":
-                if len(command) > 1:
-                    print(f"You interacted with the {command[1]}...")
-                    print("But it was not defined!")
-                else:
-                    print("But what did you interact with?")
-                #Oyuncunun olduğu odada command[1]'deki eşyaya bak (odanın içindeki bir fonksiyondan interact sonucu returnle)
-                #Odanın bir fonksiyonu içinde eşyanın durumuna göre (mesela sandıksa açılmış mı, yemekse yenmiş mi gibi) metin oluştur.
+                interactionText = self.rooms[self.currentRoomKey].interact(command[1])
+                print(interactionText)
             
             case "STATS":
                 player.print_stats()
 
             case "HELP":
-                print("""
-Interacting with this world:
+                print(f"""
+You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
-WALK - Walk around the are you're currently in
+WALK - Walk around the area you're currently in. Lists objects to interact with.
 INTERACT [OBJECTNAME] - Interact with the named object: Must contain no spaces within [OBJECTNAME].
 STATS - Display your battle stats (vitality, strength etc.)
 HELP - Display this list of commands

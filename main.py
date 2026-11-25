@@ -1,9 +1,13 @@
 import player
-import room
+from room import Room
 from roommanager import RoomManager as RM
 import Stats
 
-RoomManager = RM()
+testRoom = Room("Test Room", ["PIRATETOKEN"])
+rooms = {
+    "Test Room": testRoom
+    }
+RoomManager = RM(rooms)
 
 playerchar = player.Player("Testname", 0, 0, 0, 0)
 
