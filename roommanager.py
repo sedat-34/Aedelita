@@ -1,6 +1,11 @@
+from room import Room
+
 class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, rooms = {}, currentRoomKey = "Test Room"):
-        self.rooms = rooms
+        testRoom = Room("Test Room", ["PIRATETOKEN"])
+        self.rooms = {
+            "Test Room": testRoom
+            }
         self.currentRoomKey = currentRoomKey
 
     def parseCommand(self, command, player):
