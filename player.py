@@ -1,14 +1,14 @@
 import random
 
 class Player:
-    def __init__(self, name, hp, charisma, intelligence, sneakiness): #Örnek argümanlar. Hikaye netleştikten sonra sil.
+    def __init__(self, name): #Örnek argümanlar. Hikaye netleştikten sonra sil.
         self.name = name
 
         self.battlestats = {
-            "vit": hp,
-            "str": charisma,
-            "int": intelligence,
-            "agi": sneakiness
+            "vit": 0,
+            "str": 0,
+            "int": 0,
+            "agi": 0
         }
 
     def print_stats(self):

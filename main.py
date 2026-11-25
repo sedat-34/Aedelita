@@ -1,11 +1,11 @@
-import player
+from player import Player
 import room
 from roommanager import RoomManager as RM
 import Stats
 
 RoomManager = RM()
 
-playerchar = player.Player("Testname", 0, 0, 0, 0)
+playerchar = Player("Testname")
 
 print("Allocate your points:\n")
 
