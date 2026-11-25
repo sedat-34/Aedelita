@@ -9,7 +9,7 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
         self.currentRoomKey = currentRoomKey
 
     def parseCommand(self, command, player):
-        if command:
+        if command is not "":
             command = command.upper() #Hepsini büyük harf yap. "insPEcT sIgn" -> "INSPECT SIGN"
             command = command.split() #Girdiyi komut ve argümana ayır. "INSPECT SIGN" -> ["INSPECT", "SIGN"]
             #TODO: Komutlar kesinleşince tam akışı al.
@@ -21,8 +21,11 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     #Rastgele encounter mekaniği ekle?
                 
                 case "INTERACT":
-                    interactionText = self.rooms[self.currentRoomKey].interact(command[1])
-                    print(interactionText)
+                    if len(command) < 2:
+                        print("Usage: INTERACT [OBJECTNAME]")
+                    else:
+                        interactionText = self.rooms[self.currentRoomKey].interact(command[1])
+                        print(interactionText)
                 
                 case "STATS":
                     player.print_stats()
