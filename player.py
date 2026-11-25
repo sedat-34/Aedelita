@@ -5,10 +5,10 @@ class Player:
         self.name = name
 
         self.battlestats = {
-            "hp": hp,
-            "charisma": charisma,
-            "intelligence": intelligence,
-            "sneakiness": sneakiness
+            "vit": hp,
+            "str": charisma,
+            "int": intelligence,
+            "agi": sneakiness
         }
 
     def printStats(self):
