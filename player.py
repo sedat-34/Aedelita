@@ -11,8 +11,8 @@ class Player:
             "agi": sneakiness
         }
 
-    def printStats(self):
-        print(f"Stats of player {self.name}:\nHP {self.hp}\nCHARISMA {self.charisma}\nINTELL. {self.intelligence}\nSNEAK {self.sneakiness}")
+    def print_stats(self):
+        print(f"Stats of player {self.name}:\nVITALITY {self.battlestats["vit"]}\nSTRENGTH {self.battlestats["str"]}\nINTELL. {self.battlestats["int"]}\nAGILITY {self.battlestats["agi"]}")
 
     def roll(self, type):
         multiplier = random.randint(0, 5)
