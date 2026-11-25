@@ -7,15 +7,6 @@ RoomManager = RM()
 
 playerchar = player.Player("Testname", 0, 0, 0, 0)
 
-print("""
-Interacting with this world:
-
-COMMANDS:
-WALK - WALK AROUND THE ROOM
-INTERACT [OBJECTNAME] - INTERACT WITH THE OBJECT YOU NAMED
-
-    """)
-
 print("Allocate your points:\n")
 
 while True:
@@ -27,6 +18,8 @@ while True:
     else:
         playerchar.battlestats = basestats.copy()
 
+RoomManager.parseCommand("help", playerchar) #Instantly display help screen
+
 while True: #Fight, Navigate, Interact gibi durumları belirleyip ayırana kadar geçici döngü
     command = input("Please input your command:\n")
-    RoomManager.parseCommand(command)
+    RoomManager.parseCommand(command, playerchar)
