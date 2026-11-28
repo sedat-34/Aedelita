@@ -2,9 +2,17 @@ from player import Player
 from roommanager import RoomManager as RM
 import Stats
 
-RoomManager = RM()
+print("In this land, everyone bears a name.\nWhat is yours?")
+while True:
+    name = input()
+    confirm = input(f"Is {name} a made up name?\n(y/n)")
+    if confirm.lower() == "y":
+        playerchar = Player(name)
+        break
+    else:
+        print("Then, what is your true name?")
 
-playerchar = Player("Testname")
+RoomManager = RM(playerchar)
 
 print("Allocate your points:\n")
 
@@ -17,8 +25,8 @@ while True:
     else:
         playerchar.battlestats = basestats.copy()
 
-RoomManager.parseCommand("help", playerchar) #Instantly display help screen
+RoomManager.parseCommand("help") #Instantly display help screen
 
 while True: #Fight, Navigate, Interact gibi durumları belirleyip ayırana kadar geçici döngü
     command = input("Please input your command:\n")
-    RoomManager.parseCommand(command, playerchar)
+    RoomManager.parseCommand(command)

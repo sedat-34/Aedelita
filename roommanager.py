@@ -1,15 +1,13 @@
 from room import Room
-
+import rooms
 class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
-    def __init__(self, currentRoomKey = "Test Room"):
-        testRoom = Room("Test Room", ["PIRATETOKEN"])
-        self.rooms = {
-            "Test Room": testRoom
-            }
+    def __init__(self, playerchar, currentRoomKey = "Test Room"):
+        self.rooms = rooms.return_rooms()
         self.currentRoomKey = currentRoomKey
+        self.player = playerchar
 
-    def parseCommand(self, command, player):
-        if command is not "":
+    def parseCommand(self, command):
+        if command != "":
             command = command.upper() #Hepsini büyük harf yap. "insPEcT sIgn" -> "INSPECT SIGN"
             command = command.split() #Girdiyi komut ve argümana ayır. "INSPECT SIGN" -> ["INSPECT", "SIGN"]
             #TODO: Komutlar kesinleşince tam akışı al.
@@ -28,7 +26,7 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                         print(interactionText)
                 
                 case "STATS":
-                    player.print_stats()
+                    self.player.print_stats()
 
                 case "HELP":
                     print(f"""
