@@ -22,11 +22,18 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     if len(command) < 2:
                         print("Usage: INTERACT [OBJECTNAME]")
                     else:
-                        interactionText = self.rooms[self.currentRoomKey].interact(command[1])
-                        print(interactionText)
+                        if command[1] in self.rooms[self.currentRoomKey].contents:
+                            self.player.inventory.append(command[1])
+                            self.rooms[self.currentRoomKey].contents.remove(command[1])
+                            print(f"Got the {command[1]}! Check your INVENTORY.")
+                        else:
+                            print(f"You tried interacting with the {command[1]}...\nBut it wasn't there.")
                 
                 case "STATS":
                     self.player.print_stats()
+
+                case "INVENTORY":
+                    self.player.print_inventory()
 
                 case "HELP":
                     print(f"""
@@ -36,6 +43,7 @@ COMMANDS:
 WALK - Walk around the area you're currently in. Lists objects to interact with.
 INTERACT [OBJECTNAME] - Interact with the named object: Must contain no spaces within [OBJECTNAME].
 STATS - Display your battle stats (vitality, strength etc.)
+INVENTORY - Display your items
 HELP - Display this list of commands
                     """)
                 
