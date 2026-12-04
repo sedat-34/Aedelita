@@ -1,6 +1,6 @@
 from player import Player
 from roommanager import RoomManager as RM
-import Stats
+import stats
 
 print("In this land, everyone bears a name.\nWhat is yours?")
 while True:
