@@ -5,10 +5,10 @@ starting_points = 5
 def allocate_points(stats,points):
     while points > 0:
         print("Your stats:")
-        print("  strength:", stats["str"])
-        print("  vitality:", stats["vit"])
-        print("  intelligence:", stats["int"])
-        print("  agility:", stats["agi"])
+        print("  Strength:", stats["str"])
+        print("  Vitality:", stats["vit"])
+        print("  Intelligence:", stats["int"])
+        print("  Agility:", stats["agi"])
         print("Points left:", points)
         
         choice = input("Type str, vit, int OR agi: ").lower()

@@ -14,7 +14,11 @@ class Player:
         self.inventory = []
 
     def print_stats(self):
-        print(f"Stats of player {self.name}:\nVITALITY {self.battlestats['vit']}\nSTRENGTH {self.battlestats['str']}\nINTELL. {self.battlestats['int']}\nAGILITY {self.battlestats['agi']}")
+            print("Your stats:")
+            print("  Strength:", self.battlestats["str"])
+            print("  Vitality:", self.battlestats["vit"])
+            print("  Intelligence:", self.battlestats["int"])
+            print("  Agility:", self.battlestats["agi"])
     def print_inventory(self):
             if len(self.inventory) > 0:
                 count = {}
