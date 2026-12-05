@@ -18,7 +18,7 @@ print("Allocate your points:\n")
 
 while True:
     basestats = playerchar.battlestats.copy() #Keep a copy of how it was when all stats were zero
-    Stats.allocate_points(playerchar.battlestats, 20)
+    stats.allocate_points(playerchar.battlestats, 20)
     RoomManager.parseCommand("stats") #Instantly display stats
     done = input("Are you satisfied with your allocation? (y/n):\n")
     if done.lower() == "y":
