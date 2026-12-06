@@ -19,16 +19,16 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     self.rooms[self.currentRoomKey].walk()
                     #Rastgele encounter mekaniği ekle?
                 
-                case "INTERACT":
+                case "ACQUIRE":
                     if len(command) < 2:
-                        print("Usage: INTERACT [OBJECTNAME]")
+                        print("Usage: ACQUIRE [OBJECTNAME]")
                     else:
                         if command[1] in self.rooms[self.currentRoomKey].contents:
                             self.player.inventory.append(command[1])
                             self.rooms[self.currentRoomKey].contents.remove(command[1])
                             print(f"Got the {command[1]}! Check your INVENTORY.")
                         else:
-                            print(f"You tried interacting with the {command[1]}...\nBut it wasn't in the room.")
+                            print(f"You tried acquiring with the {command[1]}...\nBut it wasn't in this room.")
                 
                 case "STATS":
                     self.player.print_stats()
@@ -43,7 +43,6 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                             print(f"You are now in {self.currentRoomKey}")
                     else:
                         print("You look for exits and see the following:")
-                        print(self.rooms[self.currentRoomKey].exits)
                         for direction, room in self.rooms[self.currentRoomKey].exits.items():
                             print(f"{direction}: {room}")
                     
@@ -53,8 +52,8 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
 You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
-WALK - Walk around the area you're currently in. Lists objects to interact with.
-INTERACT [OBJECTNAME] - Interact with the named object: Must contain no spaces within [OBJECTNAME].
+WALK - Walk around the area you're currently in. Lists objects to ACQUIRE.
+ACQUIRE [OBJECTNAME] - ACQUIRE with the named object: Must contain no spaces within [OBJECTNAME].
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
 GO [N/S/E/W] - Go to the room in the given direction. If no direction is given, your available rooms will be listed.

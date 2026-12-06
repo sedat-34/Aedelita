@@ -5,7 +5,7 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
         if not exits:
             self.exits = [self.name]
         else:
-            self.exits = exits #Format: en fazla 4 ögeli bir dict. Keyler N, E, S, W (Kuzey Güney Doğu ve Batı için)
+            self.exits = exits #Format: en fazla 4 ögeli bir dict. Keyler N, E, S, W, NE, NW vb.
     
     def walk(self):
         if len(self.contents) > 0:
