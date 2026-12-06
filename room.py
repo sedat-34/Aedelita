@@ -5,8 +5,17 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
         if not exits:
             self.exits = [self.name]
         else:
-            self.exits = exits #Format: en fazla 4 ögeli bir array.
+            self.exits = exits #Format: en fazla 4 ögeli bir dict. Keyler N, E, S, W (Kuzey Güney Doğu ve Batı için)
     
     def walk(self):
-        for object in self.contents:
-            print(object.upper())
+        if len(self.contents) > 0:
+            count = {}
+            for item in self.contents:
+                if item in count.keys():
+                    count[item] += 1
+                else:
+                    count[item] = 1
+            for trueitem in count:
+                print(f"{trueitem} x{count[trueitem]}")
+        else:
+            print("There are no items in the room.")
