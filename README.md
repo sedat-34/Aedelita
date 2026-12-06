@@ -11,11 +11,13 @@ Credits:
 
 Sedat Arıtürk:
 Room and interaction logic
-Player and inventory design
+Player and inventory logic
 
 Berke Kıroğulları:
 Stat system
 Stat allocation
+Room & item design
+Storyline design
 
 Güney Berçem:
 
