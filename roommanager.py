@@ -7,7 +7,7 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
         self.player = playerchar
 
     def parseCommand(self, command):
-        if command != "":
+        if command.split() != []:
             command = command.upper() #Hepsini büyük harf yap. "insPEcT sIgn" -> "INSPECT SIGN"
             command = command.split() #Girdiyi komut ve argümana ayır. "INSPECT SIGN" -> ["INSPECT", "SIGN"]
             #TODO: Komutlar kesinleşince tam akışı al.
@@ -41,6 +41,8 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                         if command[1] in self.rooms[self.currentRoomKey].exits.keys():
                             self.currentRoomKey = self.rooms[self.currentRoomKey].exits[command[1]]
                             print(f"You are now in {self.currentRoomKey}")
+                        else:
+                            print("You can't go that way.\nTry using GO without a direction.")
                     else:
                         print("You look for exits and see the following:")
                         for direction, room in self.rooms[self.currentRoomKey].exits.items():

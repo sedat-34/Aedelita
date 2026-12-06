@@ -1,5 +1,5 @@
 class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Miniboss 1 odası, ara yol vs.)
-    def __init__(self, name = "", contents = {}, exits = None):
+    def __init__(self, name = "", contents = [], exits = {}):
         self.name = name#Key of the room in RoomManager.rooms dict.
         self.contents = contents #List of anything you can interact with (chests, mirrors, etc.). Strings values.
         if not exits:
