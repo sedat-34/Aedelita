@@ -1,4 +1,3 @@
-from room import Room
 import rooms
 class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Test Room"):
@@ -19,9 +18,9 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     self.rooms[self.currentRoomKey].walk()
                     #Rastgele encounter mekaniği ekle?
                 
-                case "ACQUIRE":
+                case "GET":
                     if len(command) < 2:
-                        print("Usage: ACQUIRE [OBJECTNAME]")
+                        print("Usage: GET [OBJECTNAME]")
                     else:
                         if command[1] in self.rooms[self.currentRoomKey].contents:
                             self.player.inventory.append(command[1])
@@ -55,7 +54,7 @@ You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
 WALK - Walk around the area you're currently in. Lists objects to ACQUIRE.
-ACQUIRE [OBJECTNAME] - ACQUIRE with the named object: Must contain no spaces within [OBJECTNAME].
+GET [OBJECTNAME] - ACQUIRE with the named object: Must contain no spaces within [OBJECTNAME].
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
 GO [N/S/E/W] - Go to the room in the given direction. If no direction is given, your available rooms will be listed.
