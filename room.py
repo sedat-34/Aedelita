@@ -10,13 +10,3 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
     def walk(self):
         for object in self.contents:
             print(object.upper())
-
-    def interact(self, object):
-        if object in self.contents:
-            #Handle usage logic per-object
-            #Manually generate text based on the item
-            itemtext = f"Wow, the {object} exists!"
-            self.contents.remove(object)
-            return itemtext
-        else:
-            return f"You tried INTERACTing with the {object}...\nBut it doesn't exist.\nIt may be in your inventory."

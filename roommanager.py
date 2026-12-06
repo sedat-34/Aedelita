@@ -27,7 +27,7 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                             self.rooms[self.currentRoomKey].contents.remove(command[1])
                             print(f"Got the {command[1]}! Check your INVENTORY.")
                         else:
-                            print(f"You tried interacting with the {command[1]}...\nBut it wasn't there.")
+                            print(f"You tried interacting with the {command[1]}...\nBut it wasn't in the room.")
                 
                 case "STATS":
                     self.player.print_stats()
@@ -48,6 +48,6 @@ HELP - Display this list of commands
                     """)
                 
                 case _:
-                    print("What? You didn't do that?")
+                    print("Invalid command.\nTry HELP.")
         else:
-            print("Please input a command to interact. (Try HELP)")
+            print("Please input a command to interact.\n(Try HELP)")

@@ -5,7 +5,7 @@ import stats
 print("In this land, everyone bears a name.\nWhat is yours?")
 while True:
     name = input()
-    confirm = input(f"Is {name} a made up name?\n(y/n)")
+    confirm = input(f"Is {name} truly your name?\n(y/n)")
     if confirm.lower() == "y":
         playerchar = Player(name)
         break
