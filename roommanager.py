@@ -1,6 +1,6 @@
 import rooms
 class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
-    def __init__(self, playerchar, currentRoomKey = "Test Room"):
+    def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
         self.currentRoomKey = currentRoomKey
         self.player = playerchar
