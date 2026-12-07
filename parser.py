@@ -50,7 +50,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 exit += command_list[i+1]
                             else:
                                 exit += f" {command_list[i+1]}"
-                        if exit[1] in self.rooms[self.currentRoomKey].exits.keys():
+                        if exit in self.rooms[self.currentRoomKey].exits.keys():
                             self.currentRoomKey = self.rooms[self.currentRoomKey].exits[exit]
                             print(f"You are now in {self.currentRoomKey}")
                         else:
