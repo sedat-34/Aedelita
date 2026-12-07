@@ -18,7 +18,10 @@ Berke Kıroğulları:
 * Stat allocation
 * Room & item design
 * Storyline design
+* Enemy design
 
 Güney Berçem:
+* Combat System
+* Enemy/Boss definitions
 
 (c) 2026 ALL RIGHTS RESERVED
