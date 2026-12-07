@@ -36,12 +36,12 @@ def start_fight(playerchar, enemy):
         action = input("Choose your action (ATTACK, INVENTORY, HEAL, RUN): ").strip().upper()
 
         if action== "ATTACK":
-            dmg = random.randint(1, 20) + playerchar.battlestats["str"]
+            dmg = playerchar.roll("str")
             enemy_hp = enemy_hp - dmg
             print("You dealt", dmg, "damage to", enemy["name"] + "!")
 
             if enemy_hp > 0:
-                edmg = random.randint(1, 15) + enemy["atk"]
+                edmg = random.randint(1 + enemy["atk"])
                 player_hp = player_hp - edmg
                 print(enemy["name"],"dealt",edmg, "damage to you!")
         elif action == "INVENTORY":
@@ -57,5 +57,22 @@ def start_fight(playerchar, enemy):
                 player_hp = player_hp - edmg
                 print(enemy["name"],"attacked while you healed for",edmg, "damage!")
         elif action == "RUN":
-            escape 
-            break
+            escape = random.randint(1,10) + playerchar.battlestats["agi"]
+            if escape >= 10:
+                print("You successfully escaped from", enemy["name"] + "!")
+                return "ESCAPED"
+            else:
+                edmg = random.randint(1,enemy["atk"])
+                player_hp = player_hp - edmg
+                print("You failed to escape and", enemy["name"],"dealt",edmg, "damage to you!")
+
+        else:
+            print("Invalid action. Please choose ATTACK, INVENTORY, HEAL, or RUN")
+
+        if player_hp <= 0:
+            print("You have been defeated by", enemy["name"] + "!")
+            return "DEFEATED"
+        else:
+            print("You defeated", enemy["name"] + "!")        
+            return "VICTORY"
+

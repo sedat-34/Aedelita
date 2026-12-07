@@ -32,5 +32,5 @@ class Player:
             else:
                 print("You check your inventory...\nBut it's empty.")
     def roll(self, type):
-        multiplier = random.randint(0, 5)
+        multiplier = random.randint(1, 5)
         return multiplier * self.battlestats[type]
