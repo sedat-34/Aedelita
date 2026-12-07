@@ -1,22 +1,29 @@
 import random
 def return_enemy(name):
     ENEMIES = {
+        #Final Boss
         "Dawn, Shadow of Oneself": {"hp": 35, "str": 6},
 
-        "Khan Ye, Ruler of Humanity": {"hp": 22, "str": 4},
-        "Wara Wayami, Osoroshimono": {"hp": 25, "str": 5},
-        "Dirk, de Zachte Vuist": {"hp": 28, "str": 5},
+        #Bosses
+        "Khan Ye, Ruler of Humanity": {"hp": 22, "str": 4},#Eido Boss
+        "Wara Wayami, Osoroshimono": {"hp": 25, "str": 5},#Howling Cavern Boss
+        "Dirk, de Zachte Vuist": {"hp": 28, "str": 5},#Tung Town Boss
 
+        #Eido regular enemies
         "Si-a-circil": {"hp": 10, "str": 2},
         "Chiyo": {"hp": 12, "str": 3},
         "Vault-urr": {"hp": 11, "str": 2},
         "Futaba": {"hp": 9, "str": 3},
 
+        #Howling Cavern regular enemies
         "Stone Man": {"hp": 15, "str": 3},
         "Sir Oscar the III": {"hp": 14, "str": 4},
 
+        #Tung Town regular enemies
         "Menzai, the Teacher": {"hp": 14, "str": 4},
         "Miku Nakano": {"hp": 12, "str": 3}
+
+        #Regular enemyler adı geçen final mekanlara giden yolda encounterlanabilen enemyler.
     }
 
     return ENEMIES[name]
