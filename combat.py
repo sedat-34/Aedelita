@@ -1,29 +1,25 @@
 import random
+def return_enemy(name):
+    ENEMIES = {
+        "Dawn, Shadow of Oneself": {"hp": 35, "str": 6},
 
-FINAL_BOSS = {"name": "Dawn, Shadow of Oneself", "hp": 35, "str": 6}
+        "Khan Ye, Ruler of Humanity": {"hp": 22, "str": 4},
+        "Wara Wayami, Osoroshimono": {"hp": 25, "str": 5},
+        "Dirk, de Zachte Vuist": {"hp": 28, "str": 5},
 
-ROOM_BOSSES = {
-    "Eido": {"name": "Khan Ye, Ruler of Humanity", "hp": 22, "str": 4},
-    "Howling Cavern": {"name": "Wara Wayami, Osoroshimono", "hp": 25, "str": 5},
-    "TUNG TOWN": {"name": "Dirk, de Zachte Vuist", "hp": 28, "str": 5}
-}
+        "Si-a-circil": {"hp": 10, "str": 2},
+        "Chiyo": {"hp": 12, "str": 3},
+        "Vault-urr": {"hp": 11, "str": 2},
+        "Futaba": {"hp": 9, "str": 3},
 
-ROOM_ENEMIES = {
-    "Eido": [
-        {"name": "Si-a-circil", "hp": 10, "str": 2},
-        {"name": "Chiyo", "hp": 12, "str": 3},
-        {"name": "Vault-urr", "hp": 11, "str": 2},
-        {"name": "Futaba", "hp": 9, "str": 3}
-    ],
-    "Howling Cavern": [
-        {"name": "Stone Man", "hp": 15, "str": 3},
-        {"name": "Sir Oscar the III", "hp": 14, "str": 4}
-    ],
-    "TUNG TOWN": [
-        {"name": "Menzai, the Teacher", "hp": 14, "str": 4},
-        {"name": "Miku Nakano", "hp": 12, "str": 3}
-    ]
-}
+        "Stone Man": {"hp": 15, "str": 3},
+        "Sir Oscar the III": {"hp": 14, "str": 4},
+
+        "Menzai, the Teacher": {"hp": 14, "str": 4},
+        "Miku Nakano": {"hp": 12, "str": 3}
+    }
+
+    return ENEMIES[name]
 
 def start_fight(playerchar, enemy):
     enemy_hp=enemy["hp"]
@@ -78,6 +74,6 @@ def start_fight(playerchar, enemy):
             print(f"You have been defeated by {enemy["name"]}!")
             return "DEFEATED"
         else:
-            print(f"You defeated {enemy["name"]} !")        
+            print(f"You defeated {enemy["name"]}!")        
             return "VICTORY"
 
