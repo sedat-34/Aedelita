@@ -1,5 +1,39 @@
-story before the name input will go here
+# == where the text should/ is supposed to be at
 
-I will work on this dont worry
+Long ago, on the more poorer side of japan.
 
--Berke K.
+There existed a ronin who had a calm life.
+
+The ronin was happy and full of kindness.
+
+But one day, the tragedy happened.
+
+Everybody the ronin knew and everything he had was gone
+
+Eventually the war had come to an end.
+
+But the war inside the ronin's heart was still ongoing.
+
+He fought and fought until eventually the ronin's name was lost to time.
+
+(^THE SPAWN STORY^)
+
+Care to elaborate on what your new alias will be:  [name_here]                                 # new input text maybe
+
+So you would like to be called [name_here] ?                                        #(y/n) input text for name
+
+Very well, you new alias is indeed... interesting.
+
+Now what about your stats ?                                                         #stat allocation input
+
+[stat_board] (type str,vit,agi,int)
+
+how many points would you like to invest on this stat:
+
+Hmm, I see. Are you satisfied on your stats?            #(y/n) input for stats
+
+Excellent. Every story must start from one point. And for this one you start in...
+
+[you are currently in (spawnpoint*)]      #*might change spawnpoints name(?)
+
+Commands(type nothing after a command to see your options):
