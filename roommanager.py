@@ -54,10 +54,10 @@ You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
 WALK - Walk around the area you're currently in. Lists objects to ACQUIRE.
-GET [OBJECTNAME] - ACQUIRE with the named object: Must contain no spaces within [OBJECTNAME].
+GET [OBJECTNAME] - GET the named object and it put in your inventory. No spaces in names.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
-GO [N/S/E/W] - Go to the room in the given direction. If no direction is given, your available rooms will be listed.
+GO [Optional: DIRECTION] - Go to the room in the given direction. If no direction is given, your available rooms will be listed.
 HELP - Display this list of commands
                     """)
                 
