@@ -1,5 +1,5 @@
 import rooms
-class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
+class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
         self.currentRoomKey = currentRoomKey

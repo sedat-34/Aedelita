@@ -4,7 +4,7 @@ FINAL_BOSS = {"name": "Dawn, Shadow of Oneself", "hp": 35, "atk": 6}
 
 ROOM_BOSSES = {
     "Eido": {"name": "Khan Ye, Ruler of Humanity", "hp": 22, "atk": 4},
-    "Howling Cavern": {"name": "Wora Woyomi, Osoroshimono", "hp": 25, "atk": 5},
+    "Howling Cavern": {"name": "Wara Wayami, Osoroshimono", "hp": 25, "atk": 5},
     "TUNG TOWN": {"name": "Dirk, de Zachte Vuist", "hp": 28, "atk": 5}
 }
 
@@ -28,22 +28,23 @@ ROOM_ENEMIES = {
 def start_fight(playerchar, enemy):
     enemy_hp=enemy["hp"]
     player_hp=20+playerchar.battlestats["vit"]*3 #vit * 3 mantikli geldi
+    base_hp = player_hp#Encounter başındaki temel hp
 
-    print("\nENCOUNTER:",enemy["name"],"(HP:",enemy_hp,")")
+    print(f"\nENCOUNTER: {enemy["name"]} (HP: {enemy_hp})")
 
     while enemy_hp > 0 and player_hp > 0:
-        print("\n"+playerchar.name+" HP:",player_hp," |",enemy["name"],"HP:",enemy_hp)
+        print(f"\nplayerchar.name HP: {player_hp} | {enemy["name"]} HP: {enemy_hp}")
         action = input("Choose your action (ATTACK, INVENTORY, HEAL, RUN): ").strip().upper()
 
         if action== "ATTACK":
             dmg = playerchar.roll("str")
             enemy_hp = enemy_hp - dmg
-            print("You dealt", dmg, "damage to", enemy["name"] + "!")
+            print(f"You dealt {dmg} damage to {enemy["name"]} !")
 
             if enemy_hp > 0:
                 edmg = random.randint(1 + enemy["atk"])
                 player_hp = player_hp - edmg
-                print(enemy["name"],"dealt",edmg, "damage to you!")
+                print(f"{enemy["name"]} dealt edmg damage to you!")
         elif action == "INVENTORY":
             playerchar.print_inventory()
 
@@ -51,7 +52,9 @@ def start_fight(playerchar, enemy):
             if "POTION" in playerchar.inventory:
                 playerchar.inventory.remove("POTION")
                 player_hp = player_hp + 5
-                print("You used a POTION your HP is now", player_hp)
+                if player_hp > base_hp:
+                    player_hp = base_hp
+                print(f"You used a POTION your HP is now {player_hp}")
 
                 edmg = random.randint(1, enemy["atk"])
                 player_hp = player_hp - edmg
@@ -64,15 +67,15 @@ def start_fight(playerchar, enemy):
             else:
                 edmg = random.randint(1,enemy["atk"])
                 player_hp = player_hp - edmg
-                print("You failed to escape and", enemy["name"],"dealt",edmg, "damage to you!")
+                print(f"You failed to escape and {enemy["name"]} dealt {edmg} damage to you!")
 
         else:
             print("Invalid action. Please choose ATTACK, INVENTORY, HEAL, or RUN")
 
         if player_hp <= 0:
-            print("You have been defeated by", enemy["name"] + "!")
+            print(f"You have been defeated by {enemy["name"]}!")
             return "DEFEATED"
         else:
-            print("You defeated", enemy["name"] + "!")        
+            print(f"You defeated {enemy["name"]} !")        
             return "VICTORY"
 
