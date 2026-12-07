@@ -44,8 +44,14 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                 case "GO":
                     #TODO migrate from command_list to an exit name generated like item names in GET.
                     if len(command_list) > 1:
-                        if command_list[1] in self.rooms[self.currentRoomKey].exits.keys():
-                            self.currentRoomKey = self.rooms[self.currentRoomKey].exits[command_list[1]]
+                        exit = ""
+                        for i in range(len(command_list)-1):
+                            if i == 0:
+                                exit += command_list[i+1]
+                            else:
+                                exit += f" {command_list[i+1]}"
+                        if exit[1] in self.rooms[self.currentRoomKey].exits.keys():
+                            self.currentRoomKey = self.rooms[self.currentRoomKey].exits[exit]
                             print(f"You are now in {self.currentRoomKey}")
                         else:
                             print("You can't go that way.\nTry using GO without a direction.")
