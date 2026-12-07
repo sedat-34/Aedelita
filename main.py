@@ -8,7 +8,6 @@ with open("storyline.txt", "r") as storyfile:
     for i in range(0,8):
         input(story[i])
 
-
 print("Care to elaborate on what your new alias will be:")
 while True:
     name = input()
