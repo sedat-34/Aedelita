@@ -15,7 +15,7 @@ def allocate_points(stats,points):
         if choice not in stats:
             print("That's not a valid stat. Try again")
             continue
-        amount_text = input("How many points do you want to add: ")
+        amount_text = input("How many points would you like to invest on this stat: ")
 
         if not amount_text.isdigit():
             print("Type a whole number.")
