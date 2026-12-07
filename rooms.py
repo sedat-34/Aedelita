@@ -3,14 +3,14 @@ def return_rooms():
     rooms = {
         "Spawnpoint" : Room(
             "Spawnpoint", 
-            ["PIRATETOKEN","ASHES","ASHES","ASHES","BURNT_WOOD",
-             "BURNT_WOOD","BROKEN_HILT","ARROW_HEAD","ARROW_HEAD","ROCK","ROCK","BROKEN_HILT"],
+            ["PIRATETOKEN","ASHES","ASHES","ASHES","BURNT WOOD",
+             "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "E": "Howling Cavern",
              "S": "Eido"}),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
-            ["GOLDEN_TETO", "GOLDEN_TETO", "STICK","STICK"],
+            ["GOLDEN TETO", "GOLDEN TETO", "STICK","STICK"],
             {"S": "Spawnpoint",
              "?": "Tranquil Shore"}
         ),
@@ -22,13 +22,13 @@ def return_rooms():
                 ),
         "Eido": Room(
             "Eido",
-            ["COIN", "ROYAL_PASS", "PIRATETOKEN","GOLDEN_DANDELION"],
+            ["COIN", "ROYAL PASS", "PIRATETOKEN","GOLDEN DANDELION"],
             {"N": "Spawnpoint",
              "?": "Tranquil Shore"}
                 ),
         "Tranquil Shore" : Room(
                     "Tranquil Shore",
-                    ["SAND", "SAND", "RED_SAND","BROKEN_OAR"],
+                    ["SAND", "SAND", "RED SAND","BROKEN OAR"],
                     {"E": "Spawnpoint"}#remove the spawnpoint after
                         )                  
     }

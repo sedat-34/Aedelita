@@ -1,5 +1,5 @@
 import rooms
-class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi, 
+class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
         self.currentRoomKey = currentRoomKey
@@ -7,10 +7,10 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
 
     def parseCommand(self, command):
         if command.split() != []:
-            command = command.upper() #Hepsini büyük harf yap. "insPEcT sIgn" -> "INSPECT SIGN"
-            command = command.split() #Girdiyi komut ve argümana ayır. "INSPECT SIGN" -> ["INSPECT", "SIGN"]
+            command_list = command.upper().split()#Komutu listeye ayır ve büyük harf yap.
+            command = command_list[0]#Listenin ilk elemanı işlenen komut (GO, WALK vs.)
             #TODO: Komutlar kesinleşince tam akışı al.
-            match command[0]:
+            match command:
                 case "WALK":
                     #TODO: When enemy definitions are done, add a chance for an encounter.
                     print(f"You walked around in {self.rooms[self.currentRoomKey].name}!")
@@ -19,15 +19,21 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     #Rastgele encounter mekaniği ekle?
                 
                 case "GET":
-                    if len(command) < 2:
+                    if len(command_list) < 2:
                         print("Usage: GET [OBJECTNAME]")
                     else:
-                        if command[1] in self.rooms[self.currentRoomKey].contents:
-                            self.player.inventory.append(command[1])
-                            self.rooms[self.currentRoomKey].contents.remove(command[1])
-                            print(f"Got the {command[1]}! Check your INVENTORY.")
+                        itemname = ""
+                        for i in range(len(command_list)-1):
+                            if i == 0:
+                                itemname += command_list[i+1]
+                            else:
+                                itemname += f" {command_list[i+1]}"
+                        if itemname in self.rooms[self.currentRoomKey].contents:
+                            self.player.inventory.append(itemname)
+                            self.rooms[self.currentRoomKey].contents.remove(itemname)
+                            print(f"Got the {itemname}! Check your INVENTORY.")
                         else:
-                            print(f"You tried acquiring with the {command[1]}...\nBut it wasn't in this room.")
+                            print(f"You tried getting the {itemname}...\nBut it wasn't in this room.")
                 
                 case "STATS":
                     self.player.print_stats()
@@ -36,9 +42,16 @@ class RoomManager: #Oyuncunun bulunduğu odayla etkileşimi,
                     self.player.print_inventory()
 
                 case "GO":
-                    if len(command) > 1:
-                        if command[1] in self.rooms[self.currentRoomKey].exits.keys():
-                            self.currentRoomKey = self.rooms[self.currentRoomKey].exits[command[1]]
+                    #TODO migrate from command_list to an exit name generated like item names in GET.
+                    if len(command_list) > 1:
+                        exit = ""
+                        for i in range(len(command_list)-1):
+                            if i == 0:
+                                exit += command_list[i+1]
+                            else:
+                                exit += f" {command_list[i+1]}"
+                        if exit[1] in self.rooms[self.currentRoomKey].exits.keys():
+                            self.currentRoomKey = self.rooms[self.currentRoomKey].exits[exit]
                             print(f"You are now in {self.currentRoomKey}")
                         else:
                             print("You can't go that way.\nTry using GO without a direction.")

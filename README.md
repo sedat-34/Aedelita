@@ -10,15 +10,20 @@ How to play:
 Credits:
 
 Sedat Arıtürk:
-Room and interaction logic
-Player and inventory logic
+* Room and interaction logic
+* Parser logic:
+    * WALK, GET, STATS, INVENTORY, GO, HELP
+* Player and inventory logic
 
 Berke Kıroğulları:
-Stat system
-Stat allocation
-Room & item design
-Storyline design
+* Stat system
+* Stat allocation
+* Room & item design
+* Storyline design
+* Enemy design
 
 Güney Berçem:
+* Combat System
+* Enemy/Boss definitions
 
 (c) 2026 ALL RIGHTS RESERVED
