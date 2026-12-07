@@ -27,7 +27,7 @@ def return_rooms():
              "?": "Tranquil Shore"}
                 ),
         "Tranquil Shore" : Room(
-                    "Tranquill Shore",
+                    "Tranquil Shore",
                     ["SAND", "SAND", "RED_SAND","BROKEN_OAR"],
                     {"E": "Spawnpoint"}#remove the spawnpoint after
                         )                  
