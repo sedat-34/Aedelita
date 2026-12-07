@@ -1,5 +1,3 @@
-# == where the text should/ is supposed to be at
-
 Long ago, on the more poorer side of japan.
 There existed a ronin who had a calm life.
 The ronin was happy and full of kindness.
@@ -9,8 +7,4 @@ Eventually the war had come to an end.
 But the war inside the ronin's heart was still ongoing.
 He fought and fought until eventually the ronin's name was lost to time.
 
-(^THE SPAWN STORY^)
 
-[you are currently in (spawnpoint*)]      #*might change spawnpoints name(?)
-
-Commands(type nothing after a command to see your options):
