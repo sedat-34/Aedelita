@@ -59,6 +59,8 @@ def start_fight(playerchar, enemy):
                 edmg = random.randint(1, enemy["atk"])
                 player_hp = player_hp - edmg
                 print(enemy["name"],"attacked while you healed for",edmg, "damage!")
+            else:
+                print("You appear to be out of POTIONs")
         elif action == "RUN":
             escape = random.randint(1,10) + playerchar.battlestats["agi"]
             if escape >= 10:
