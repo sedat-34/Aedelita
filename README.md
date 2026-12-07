@@ -11,6 +11,8 @@ Credits:
 
 Sedat Arıtürk:
 * Room and interaction logic
+* Parser logic:
+    * WALK, GET, STATS, INVENTORY, GO, HELP
 * Player and inventory logic
 
 Berke Kıroğulları:
