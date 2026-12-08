@@ -66,7 +66,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
 You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
-WALK - Walk around the area you're currently in. Lists objects to ACQUIRE.
+WALK - Walk around the area you're currently in. Lists objects to GET.
 GET [OBJECTNAME] - GET the named object and it put in your inventory. No spaces in names.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
