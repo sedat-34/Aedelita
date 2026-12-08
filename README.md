@@ -12,7 +12,7 @@ Credits:
 
 Sedat Arıtürk:
 * Room and interaction logic
-* Parser logic:
+* Main logic:
     * WALK, SCOUT, GET, STATS, INVENTORY, GO, HELP
 * Player and inventory logic
 
@@ -26,5 +26,6 @@ Berke Kıroğulları:
 Güney Berçem:
 * Combat System
 * Enemy/Boss definitions
+* Combat parser logic
 
 (c) 2026 ALL RIGHTS RESERVED
