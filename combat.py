@@ -26,7 +26,7 @@ def return_enemy(name):
         #Regular enemyler adı geçen final mekanlara giden yolda encounterlanabilen enemyler.
     }
 
-    return ENEMIES[name]
+    return {"name": name, "hp": ENEMIES[name]["hp"], "str": ENEMIES[name]["str"]}
 
 def start_fight(playerchar, enemy):
     enemy_hp=enemy["hp"]
@@ -36,7 +36,7 @@ def start_fight(playerchar, enemy):
     print(f"\nENCOUNTER: {enemy["name"]} (HP: {enemy_hp})")
 
     while enemy_hp > 0 and player_hp > 0:
-        print(f"\nplayerchar.name HP: {player_hp} | {enemy["name"]} HP: {enemy_hp}")
+        print(f"\n{playerchar.name} HP: {player_hp} | {enemy["name"]} HP: {enemy_hp}")
         action = input("Choose your action (ATTACK, INVENTORY, HEAL, RUN): ").strip().upper()
 
         if action== "ATTACK":
@@ -80,7 +80,6 @@ def start_fight(playerchar, enemy):
         if player_hp <= 0:
             print(f"You have been defeated by {enemy["name"]}!")
             return "DEFEATED"
-        else:
-            print(f"You defeated {enemy["name"]}!")        
-            return "VICTORY"
+    print(f"You defeated {enemy["name"]}!")        
+    return "VICTORY"
 
