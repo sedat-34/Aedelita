@@ -1,8 +1,9 @@
 class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Miniboss 1 odası, ara yol vs.)
-    def __init__(self, name = "", contents = [], exits = {}):
-        self.name = name#Key of the room in RoomManager.rooms dict.
-        self.contents = contents #List of anything you can interact with (chests, mirrors, etc.). Strings
-        self.exits = exits
+    def __init__(self, name = None, contents = None, exits = None, enemies = None):
+        self.name = name if name is not None else "" #Key of the room in RoomManager.rooms dict.
+        self.contents = contents if contents is not None else [] #List of anything you can interact with (chests, mirrors, etc.). Strings
+        self.exits = exits if exits is not None else {}
+        self.enemies = enemies if enemies is not None else []
     
     def walk(self):
         if len(self.contents) > 0:
@@ -16,3 +17,16 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
                 print(f"{trueitem} x{count[trueitem]}")
         else:
             print("There are no items in the room.")
+    
+    def scout(self):
+        if len(self.enemies) > 0:
+            count = {}
+            for enemy in self.enemies:
+                if enemy in count.keys():
+                    count[item] += 1
+                else:
+                    count[item] = 1
+            for trueenemt in count:
+                print(f"{trueenemy} x{count[enemy]}")
+        else:
+            print("There are no enemies in the room.")
