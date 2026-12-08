@@ -7,14 +7,19 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
 
     def parseCommand(self, command):
         if command.split() != []:
-            command_list = command.upper().split()#Komutu listeye ayır ve büyük harf yap.
+            command_list = command.upper().strip().split()#Komutu listeye ayır ve büyük harf yap.
             command = command_list[0]#Listenin ilk elemanı işlenen komut (GO, WALK vs.)
             match command:
                 case "WALK":
                     print(f"You walked around in {self.rooms[self.currentRoomKey].name}!")
-                    print(f"You saw the following:")
+                    print("You saw the following:")
                     self.rooms[self.currentRoomKey].walk()
                     #Rastgele encounter mekaniği ekle? Yavaştan başlıyoruz -Sedat.
+                
+                case "SCOUT":
+                    print(f"You scouted {self.rooms[self.currentRoomKey].name} for enemies...")
+                    print("You saw the following:")
+                    self.rooms[self.currentRoomKey].scout()
                 
                 case "GET":
                     if len(command_list) < 2:
@@ -63,7 +68,8 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
 You are currently in {self.rooms[self.currentRoomKey].name}
 
 COMMANDS:
-WALK - Walk around the area you're currently in. Lists objects to GET.
+WALK - Walk around the area you're currently in. Lists objects to GET. You may encounter an enemy.
+SCOUT - SCOUTs for enemies in the room. Lists all enemies you may encounter on a WALK.
 GET [OBJECTNAME] - GET the named object and it put in your inventory.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
