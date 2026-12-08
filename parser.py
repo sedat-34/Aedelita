@@ -9,14 +9,12 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
         if command.split() != []:
             command_list = command.upper().split()#Komutu listeye ayır ve büyük harf yap.
             command = command_list[0]#Listenin ilk elemanı işlenen komut (GO, WALK vs.)
-            #TODO: Komutlar kesinleşince tam akışı al.
             match command:
                 case "WALK":
-                    #TODO: When enemy definitions are done, add a chance for an encounter.
                     print(f"You walked around in {self.rooms[self.currentRoomKey].name}!")
                     print(f"You saw the following:")
                     self.rooms[self.currentRoomKey].walk()
-                    #Rastgele encounter mekaniği ekle?
+                    #Rastgele encounter mekaniği ekle? Yavaştan başlıyoruz -Sedat.
                 
                 case "GET":
                     if len(command_list) < 2:
@@ -42,7 +40,6 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                     self.player.print_inventory()
 
                 case "GO":
-                    #TODO migrate from command_list to an exit name generated like item names in GET.
                     if len(command_list) > 1:
                         exit = ""
                         for i in range(len(command_list)-1):
