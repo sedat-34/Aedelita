@@ -7,7 +7,9 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "E": "Howling Cavern",
-             "S": "Eido"}),
+             "S": "Eido"},
+             ["Si-a-circil"],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
+             ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
             ["GOLDEN TETO", "GOLDEN TETO", "STICK","STICK"],

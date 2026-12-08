@@ -1,4 +1,6 @@
 import rooms
+import random
+import combat
 class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
@@ -14,7 +16,15 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                     print(f"You walked around in {self.rooms[self.currentRoomKey].name}!")
                     print("You saw the following:")
                     self.rooms[self.currentRoomKey].walk()
-                    #Rastgele encounter mekaniği ekle? Yavaştan başlıyoruz -Sedat.
+                    #Rastgele encounter mekaniği.
+                    if len(self.rooms[self.currentRoomKey].enemies) > 0:#Enemy varsa
+                        rand = random.randint(1,10)#%10 encounter ihtimali
+                        if rand >= 1:
+                            enemy = self.rooms[self.currentRoomKey].enemies[random.randint(0, len(self.rooms[self.currentRoomKey].enemies) - 1)]
+                            success = combat.start_fight(self.player, combat.return_enemy(enemy))
+                            if success == "VICTORY":
+                                self.rooms[self.currentRoomKey].enemies.remove(enemy)
+
                 
                 case "SCOUT":
                     print(f"You scouted {self.rooms[self.currentRoomKey].name} for enemies...")

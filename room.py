@@ -23,10 +23,10 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
             count = {}
             for enemy in self.enemies:
                 if enemy in count.keys():
-                    count[item] += 1
+                    count[enemy] += 1
                 else:
-                    count[item] = 1
-            for trueenemt in count:
+                    count[enemy] = 1
+            for trueenemy in count:
                 print(f"{trueenemy} x{count[enemy]}")
         else:
             print("There are no enemies in the room.")
