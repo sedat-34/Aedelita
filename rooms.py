@@ -12,10 +12,61 @@ def return_rooms():
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
-            ["GOLDEN TETO", "GOLDEN TETO", "STICK","STICK"],
+            ["GOLDEN TETO", "GOLDEN TETO", "Stick","Stick"],
             {"S": "Spawnpoint",
-             "?": "Tranquil Shore"}
+             "N": "Dirt Path",
+             "NE": "Grass Path"}
         ),
+        "Small Hut" : Room(
+            "Small Hut",
+            ["Bat", "Bat", "Fish", "Fish", "Spear", "Stick"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Maru Shrine" : Room(
+            "Maru Shrine",
+            ["Talisman", "Incense", "Incense", "Incense"],
+            {"W": "Small Hut",
+             "E": "Big Hut"}
+                ),
+                "Grass Path" : Room(
+            "Grass Path",
+            ["Fresh Grass", "Fresh Grass", "Paper"],
+            {"NW": "Tung Shrine",
+             "SW": "TUNG TOWN",
+             "NE": "Busy Dojo"}
+                ),
+        "Busy Dojo" : Room(
+            "Busy Dojo",
+            ["Wooden Sword","Gi"],
+            {"SW": "Grass Path",
+             "N": "Big Hut"}
+                ),
+        "Dirt Path" : Room(
+            "Dirt Path",
+            ["ROCK"],
+            {"S": "TUNG TOWN",
+             "N": "Small Hut"}
+                ),
+        "Big Hut" : Room(
+            "Big Hut",
+            ["ROCK"],
+            {"S": "Busy Dojo",
+             "SE": "Chieftain's Office",
+             "W": "Maru Shrine"}
+                ),
+        "Tung Shrine" : Room(
+            "Tung Shrine",
+            ["Talisman","Incense","Incense","Incense","PIRATETOKEN"],
+            {"SE": "Grass Path"}
+                ),
+        "Chieftain's Office" : Room(
+                    "Chieftain's Office",
+                    ["Files","Files","Files","Book","Book","Book",],
+                    {"NW": "Big Hut",
+                     "?": "Tranquil Shore",
+                     "BACK": "Tung Town"}
+                        ),
         "Howling Cavern" : Room(
             "Howling Cavern",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],

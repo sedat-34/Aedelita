@@ -1,0 +1,38 @@
+#shrines are the ones where we use int
+#if I added the room I'll put a ! next to it
+#also if its fully done (walking etc.) I'll put done next to it too
+#so sorry for not finishing the items and enemy encounters I'll finish it tomorrow
+Tung town:
+
+Small Hut ! done
+Chieftain's Office(boss room) ! done
+Busy Dojo(mini boss room) !
+Dirt Path ! done
+Big Hut ! done
+Grass Path ! done
+
+Tung Shrine ! done
+Maru Shrine ! done
+
+Eido:
+
+Really Expensive House
+Affordable House
+Eido Central Estate(boss room)
+Sand Garden
+Serpent's Residence(mini boss room)
+
+Jade Shrine
+Hope Shrine
+Shrine Of Celebration
+
+Howling cavern:
+
+Small Path
+Large Opening
+North Path
+East Path
+Path With A Flower
+
+
+Fox Shrine
