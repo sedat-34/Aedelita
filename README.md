@@ -12,7 +12,7 @@ Credits:
 
 Sedat Arıtürk:
 * Room and interaction logic
-* Main logic:
+* Main parser logic:
     * WALK, SCOUT, GET, STATS, INVENTORY, GO, HELP
 * Player and inventory logic
 
