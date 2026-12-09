@@ -18,8 +18,8 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                     self.rooms[self.currentRoomKey].walk()
                     #Rastgele encounter mekaniği.
                     if len(self.rooms[self.currentRoomKey].enemies) > 0:#Enemy varsa
-                        rand = random.randint(1,10)#%10 encounter ihtimali
-                        if rand >= 1:
+                        rand = random.randint(1,5)#%20 encounter ihtimali
+                        if rand >= 5:
                             enemy = self.rooms[self.currentRoomKey].enemies[random.randint(0, len(self.rooms[self.currentRoomKey].enemies) - 1)]
                             success = combat.start_fight(self.player, combat.return_enemy(enemy))
                             if success == "VICTORY":
