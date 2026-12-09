@@ -27,6 +27,6 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
                 else:
                     count[enemy] = 1
             for trueenemy in count:
-                print(f"{trueenemy} x{count[enemy]}")
+                print(f"{trueenemy} x{count[trueenemy]}")
         else:
             print("There are no enemies in the room.")
