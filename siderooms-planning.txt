@@ -14,13 +14,14 @@ Grass Path ! done
 Tung Shrine ! done
 Maru Shrine ! done
 
-Eido:
+Eido: (rooms have been added but havent gotten around to adding movement between them(so sorry))
 
 Really Expensive House
 Affordable House
 Eido Central Estate(boss room)
 Sand Garden
 Serpent's Residence(mini boss room)
+Path Leading To A Town
 
 Jade Shrine
 Hope Shrine
@@ -33,6 +34,7 @@ Large Opening
 North Path
 East Path
 Path With A Flower
+Lush Cave
 
 
 Fox Shrine

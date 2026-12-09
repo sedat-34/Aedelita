@@ -12,26 +12,27 @@ def return_rooms():
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
-            ["GOLDEN TETO", "GOLDEN TETO", "Stick","Stick"],
+            ["GOLDEN TETO", "GOLDEN TETO", "STICK","STICK"],
             {"S": "Spawnpoint",
              "N": "Dirt Path",
-             "NE": "Grass Path"}
+             "NE": "Grass Path"},
+             ["Si-a-circil"],
         ),
         "Small Hut" : Room(
             "Small Hut",
-            ["Bat", "Bat", "Fish", "Fish", "Spear", "Stick"],
+            ["BAT", "BAT", "FISH", "FISH", "SPEAR", "STICK"],
             {"S": "Dirt Path",
              "E": "Maru Shrine"}
                 ),
         "Maru Shrine" : Room(
             "Maru Shrine",
-            ["Talisman", "Incense", "Incense", "Incense"],
+            ["TALISMAN", "INCENSE", "INCENSE", "INCENSE"],
             {"W": "Small Hut",
              "E": "Big Hut"}
                 ),
                 "Grass Path" : Room(
             "Grass Path",
-            ["Fresh Grass", "Fresh Grass", "Paper"],
+            ["FRESH GRASS", "Fresh Grass", "CHEST"],
             {"NW": "Tung Shrine",
              "SW": "TUNG TOWN",
              "NE": "Busy Dojo"}
@@ -44,7 +45,7 @@ def return_rooms():
                 ),
         "Dirt Path" : Room(
             "Dirt Path",
-            ["ROCK"],
+            ["CHEST", "ROCK","ROCK"],
             {"S": "TUNG TOWN",
              "N": "Small Hut"}
                 ),
@@ -57,12 +58,12 @@ def return_rooms():
                 ),
         "Tung Shrine" : Room(
             "Tung Shrine",
-            ["Talisman","Incense","Incense","Incense","PIRATETOKEN"],
+            ["TALISMAN","INCENSE","INCENSE","INCENSE","PIRATETOKEN"],
             {"SE": "Grass Path"}
                 ),
         "Chieftain's Office" : Room(
                     "Chieftain's Office",
-                    ["Files","Files","Files","Book","Book","Book",],
+                    ["FILES","FILES","FILES","BOOK","BOOK","BOOK",],
                     {"NW": "Big Hut",
                      "?": "Tranquil Shore",
                      "BACK": "Tung Town"}
@@ -79,6 +80,60 @@ def return_rooms():
             {"N": "Spawnpoint",
              "?": "Tranquil Shore"}
                 ),
+        "Really Expensive House" : Room(
+            "Really Expensive House",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Affordable House" : Room(
+            "Small Hut",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Eido Central Estate" : Room(
+            "Small Hut",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Sand Garden" : Room(
+            "Small Hut",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Serpent's Residence" : Room(
+            "Serpent's Residence",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Path Leading To A Town" : Room(
+            "Path Leading To A Town",
+            ["POTION"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Jade Shrine" : Room(
+            "Jade Shrine",
+            ["TALISMAN","INCENSE","INCENSE","INCENSE"],
+            {"S": "Dirt Path",
+             "E": "Maru Shrine"}
+                ),
+        "Shrine Of Celebration" : Room(
+                    "Shrine Of Celebration",
+                    ["TALISMAN","INCENSE","INCENSE","INCENSE"],
+                    {"S": "Dirt Path",
+                     "E": "Maru Shrine"}
+                        ),
+        "Hope Shrine" : Room(
+                    "Hope Shrine",
+                    ["TALISMAN","INCENSE","INCENSE","INCENSE"],
+                    {"S": "Dirt Path",
+                     "E": "Maru Shrine"}
+                        ),
         "Tranquil Shore" : Room(
                     "Tranquil Shore",
                     ["SAND", "SAND", "RED SAND","BROKEN OAR"],
