@@ -13,10 +13,15 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
                     count[item] += 1
                 else:
                     count[item] = 1
+            roomHasPuzzle = False
             for trueitem in count:
+                if trueitem == "PUZZLE":
+                    roomHasPuzzle = True
                 print(f"{trueitem} x{count[trueitem]}")
         else:
             print("There are no items in the room.")
+        if roomHasPuzzle:
+            print("There seems to be a PUZZLE!\nTry SOLVEing it.")
     
     def scout(self):
         if len(self.enemies) > 0:
