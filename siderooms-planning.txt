@@ -27,7 +27,7 @@ Jade Shrine
 Hope Shrine
 Shrine Of Celebration
 
-Howling cavern:
+Howling cavern: (rooms have been added but there may be extra rooms we need to delete)
 
 Small Path
 Large Opening
@@ -35,6 +35,9 @@ North Path
 East Path
 Path With A Flower
 Lush Cave
-
+Cave With Water Dripping
+Graveyard of Dead Heros
+Oscar's Spot
 
 Fox Shrine
+Shrine Smelling like Burnt Roses
