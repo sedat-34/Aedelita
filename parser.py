@@ -80,10 +80,11 @@ You are currently in {self.rooms[self.currentRoomKey].name}
 COMMANDS:
 WALK - Walk around the area you're currently in. Lists objects to GET. You may encounter an enemy.
 SCOUT - SCOUTs for enemies in the room. Lists all enemies you may encounter on a WALK.
+SOLVE - If you find a PUZZLE on a WALK, 
 GET [OBJECTNAME] - GET the named object and it put in your inventory.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
-GO [Optional: DIRECTION] - Go to the room in the given direction. If no direction is given, your available rooms will be listed.
+GO [Optional: DIRECTION] - Go to the room in the given direction. If no direction is given, your available rooms will be listed. as Direction: Room
 HELP - Display this list of commands
                     """)
                 
