@@ -72,5 +72,7 @@ def useItem(player, item):
     if item == "CHEST":
         print("We didn't quite add CHESTs yet.")
         player.inventory.remove("CHEST")
+    elif item == "PUZZLE":
+        print("This PUZZLE shouldn't be in your inventory.")
     else:
         applyStat(player, item)
