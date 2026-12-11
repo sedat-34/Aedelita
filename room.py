@@ -6,6 +6,7 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
         self.enemies = enemies if enemies is not None else []
     
     def walk(self):
+        roomHasPuzzle = False
         if len(self.contents) > 0:
             count = {}
             for item in self.contents:
@@ -13,7 +14,6 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
                     count[item] += 1
                 else:
                     count[item] = 1
-            roomHasPuzzle = False
             for trueitem in count:
                 if trueitem == "PUZZLE":
                     roomHasPuzzle = True
