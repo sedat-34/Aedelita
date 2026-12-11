@@ -68,9 +68,11 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                 
                 case "USE":
                     itemname = ""
-                    for i in range(len(command_list) - 1):
-                        if (i == 0) or (i == len(command_list) - 2):
+                    for i in range(len(command_list)-1):
+                        if i == 0:
                             itemname += command_list[i+1]
+                        else:
+                            itemname += f" {command_list[i+1]}"
                     if itemname in self.player.inventory:
                         print(f"Using the {itemname}!")
                         useItem(self.player, itemname)
