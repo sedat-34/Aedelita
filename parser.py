@@ -104,21 +104,45 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                     
 
                 case "HELP":
-                    print(f"""
+                    if len(command_list) < 2:
+                        print(f"""
 You are currently in {currentRoom.name}
+Enter "HELP [COMMANDNAME]" for more info on each command.
+COMMAND NAMES: WALK, SCOUT, SOLVE, GET, USE, INVENTORY, GO, HELP
 
-COMMANDS:
-WALK - Walk around the area you're currently in. Lists objects to GET. You may encounter an enemy.
-SCOUT - SCOUTs for enemies in the room. Lists all enemies you may encounter on a WALK.
-SOLVE - If you find a PUZZLE on a WALK, 
-GET [OBJECTNAME] - GET OBJECTNAME from the room in your inventory.
-USE [ITEM] - USE the named ITEM from your inventory. If it's a chest, get a random item. Otherwise, you get a stat boost.
+WALK - Walk around the area you're currently in.
+SCOUT - SCOUTs for enemies in the room.
+SOLVE - If you find a PUZZLE on a WALK, SOLVE it with this for a reward.
+GET [ITEM] - GET the named ITEM from the room in your inventory.
+USE [ITEM] - USE the named ITEM from your inventory.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
-GO [Optional: DIRECTION] - Go to the room in the given direction. If no direction is given, your available rooms will be listed. as Direction: Room
+GO [Optional: DIRECTION] - GO to the room in the given direction.
 HELP - Display this list of commands
-                    """)
-                
+                        """)
+                    else:
+                        match command_list[1]:
+                            case "HELP":
+                                print("HELP - Displays general command info.")
+                            case "WALK":
+                                print("WALK - WALK in the room you're currently in.")
+                            case "SCOUT":
+                                print("SCOUT - Prints how many there are of each enemy in your current room.")
+                            case "SOLVE":
+                                print("SOLVE - If there's a PUZZLE in your room, SOLVEs it")
+                            case "GET":
+                                print("GET [ITEM] - GET the named ITEM from the room in your inventory.")
+                            case "USE":
+                                print("USE [ITEM] - USE the named ITEM for a stat boost. If it's a chest, get a random new item instead.")
+                            case "STATS":
+                                print("STATS - Prints out your strength, vitality, intelligence and agility stats; in that order.")
+                            case "INVENTORY":
+                                print("INVENTORY - Prints how many there are of each item in your inventory.")
+                            case "GO":
+                                print("GO [OPTIONAL: DIRECTION] - GO to the named direction. If no direction is given, all directions are printed out as \"Direction: Destination}\"")
+                            case _:
+                                print("Invalid command.\nTry using just HELP.")
+
                 case _:
                     print("Invalid command.\nTry HELP.")
         else:
