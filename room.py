@@ -17,7 +17,8 @@ class Room: #Oyun dünyasında dolaşırken bulunabilen herhangi bir oda (Minibo
             for trueitem in count:
                 if trueitem == "PUZZLE":
                     roomHasPuzzle = True
-                print(f"{trueitem} x{count[trueitem]}")
+                else:
+                    print(f"{trueitem} x{count[trueitem]}")
         else:
             print("There are no items in the room.")
         if roomHasPuzzle:
