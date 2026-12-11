@@ -16,7 +16,8 @@ Sedat Arıtürk:
 * Main parser logic:
     * WALK, SCOUT, GET, STATS, INVENTORY, GO, HELP
     * Tying random combat encounters to the parser
-* Player and inventory logic
+* Player logic
+* Item logic and behavior
 
 Berke Kıroğulları:
 * Stat system
