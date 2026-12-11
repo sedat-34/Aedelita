@@ -26,7 +26,6 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                             if success == "VICTORY":
                                 currentRoom.enemies.remove(enemy)
 
-                
                 case "SCOUT":
                     print(f"You scouted {currentRoom.name} for enemies...")
                     print("You saw the following:")
@@ -38,13 +37,14 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                             currentRoom.contents.remove("PUZZLE")
                         print("You attempt to solve the puzzle...")
                         puzzlescore = self.player.roll("int")
-                        if puzzlescore > 10: #Fair roll. Needs the multiplier to land on 2 for a 5/5/5/5 balanced build.
-                            print("Success! Add functionality to success tomorrow.")
+                        if puzzlescore >= 10: #Fair roll. Needs the multiplier to land on 2 for a 5/5/5/5 balanced build.
+                            print("Success! You felt a new CHEST in your INVENTORY.")
+                            self.player.inventory.append("CHEST")
                         else:
                             print("Failure. You cannot attempt to solve the puzzle again.")
                     else:
-                        print("You attempt to solve the puzzle...\nBut there is no puzzle in this room.")
-                
+                        print("You attempt to solve a puzzle...\nBut there is no puzzle in this room.")
+            
                 case "GET":
                     if len(command_list) < 2:
                         print("Usage: GET [OBJECTNAME]")
