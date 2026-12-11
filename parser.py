@@ -1,6 +1,7 @@
 import rooms
 import random
 import combat
+from items import useItem
 class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
@@ -61,6 +62,18 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                             print(f"Got the {itemname}! Check your INVENTORY.")
                         else:
                             print(f"You tried getting the {itemname}...\nBut it wasn't in this room.")
+                
+                case "USE":
+                    itemname = ""
+                    for i in range(len(command_list) - 1):
+                        if (i == 0) or (i == len(command_list) - 2):
+                            itemname += command_list[i+1]
+                    if itemname in self.player.inventory:
+                        print(f"Using the {itemname}!")
+                        useItem(self.player, itemname)
+
+                    else:
+                        print("That item is not in your INVENTORY.")
                 
                 case "STATS":
                     self.player.print_stats()
