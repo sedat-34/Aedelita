@@ -1,43 +1,39 @@
-#shrines are the ones where we use int
-#if I added the room I'll put a ! next to it
-#also if its fully done (walking etc.) I'll put done next to it too
-#so sorry for not finishing the items and enemy encounters I'll finish it tomorrow
+#if its fully done (walking etc.) I'll put ! next to it
 Tung town:
 
-Small Hut ! done
-Chieftain's Office(boss room) ! done
+Small Hut !
+Chieftain's Office(boss room) !
 Busy Dojo(mini boss room) !
-Dirt Path ! done
-Big Hut ! done
-Grass Path ! done
+Dirt Path !
+Big Hut !
+Grass Path !
 
-Tung Shrine ! done
-Maru Shrine ! done
+Tung Shrine !
+Maru Shrine !
 
 Eido: (rooms have been added but havent gotten around to adding movement between them(so sorry))
 
 Really Expensive House
-Affordable House
-Eido Central Estate(boss room)
-Sand Garden
-Serpent's Residence(mini boss room)
-Path Leading To A Town
+Affordable House !
+Eido Central Estate(boss room) !
+Sand Garden !
+Serpent's Residence(mini boss room) !
+Path Leading To A Town !
 
-Jade Shrine
-Hope Shrine
+Jade Shrine !
+Hope Shrine !
 Shrine Of Celebration
 
 Howling cavern: (rooms have been added but there may be extra rooms we need to delete)
 
-Small Path
+Small Path !
 Large Opening
-North Path
-East Path
-Path With A Flower
-Lush Cave
-Cave With Water Dripping
-Graveyard of Dead Heros
-Oscar's Spot
-
-Fox Shrine
-Shrine Smelling like Burnt Roses
+South Path !
+Path With A Flower !
+Lush Cave !
+Cave With Water Dripping !
+Graveyard of Dead Heroes !
+Oscar's Spot !
+Crimson Needleworks !
+Fox Shrine !
+Shrine Smelling like Burnt Roses !

@@ -7,10 +7,8 @@ def return_rooms():
             "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
-             "E": "Howling Cavern",
-             "S": "Eido",
-             "?": "Tranquil Shore",
-             "A": "A"},#delete option to go to tranquil shore after testing!!! -Berke 10 Aralık.
+             "S": "Howling Cavern",
+             "E": "Eido"},
              ["Si-a-circil",],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
              ),
         "TUNG TOWN" : Room(
@@ -81,136 +79,165 @@ def return_rooms():
                         ),
         "Howling Cavern" : Room(
             "Howling Cavern",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint",
-             "?": "Tranquil Shore"}
+            ["PEBBLE", "PEBBLE", "COPPER","ROCK","ARROW HEAD"],
+            {"N": "Spawnpoint",
+             "S": "South Path",
+             "W": "Small Path"}
                 ),
         "Eido": Room(
             "Eido",
-            ["COIN", "ROYAL PASS", "PIRATETOKEN","GOLDEN DANDELION"],
+            ["GOLDEN DANDELION","PEBBLE","ROCK","SPEAR"],
             {"N": "Spawnpoint",
              "SE": "Path Leading To A Town",
-             "WS": "Hope Shrine"}
+             "NE": "Hope Shrine"}
                 ),
         "Really Expensive House" : Room(
             "Really Expensive House",
-            ["POTION"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            ["POTION","PUZZLE"],
+            {"E": "Shrine Of Celebration",
+             "W": "Hope Shrine"},
+             ["Futaba","Miku Nakano"]
                 ),
         "Affordable House" : Room(
-            "Small Hut",
-            ["POTION"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            "Affordable House",
+            ["POTION","PUZZLE"],
+            {"S": "Jade Shrine",
+             "E": "Eido Central Estate"},
+             ["Chiyo","Chiyori",""]
                 ),
         "Eido Central Estate" : Room(
-            "Small Hut",
+            "Eido Central Estate",
             ["POTION","SHARD OF MEMORY"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            {"W": "Affordable House",
+             "N": "Shrine Of Celebration",
+             "BACK": "Eido"},
+             ["Khan Ye, Ruler of Humanity","Chief Estate Butler","Estate Butler"]
                 ),
         "Sand Garden" : Room(
-            "Small Hut",
+            "Sand Garden",
             ["POTION","PUZZLE","SAND","SAND","ROCK"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            {"N": "Path Leading To A Town",
+             "E": "Serpent's Residence"},
+             ["Estate Butler","Estate Butler","Serpent of the Si"]
                 ),
         "Serpent's Residence" : Room(
             "Serpent's Residence",
             ["POTION","PUZZLE","VENOM","VENOM","POTION"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"},
-             ["Si-a-circil"]
+            {"W": "Sand Garden",
+             "E": "Jade Shrine"},
+             ["Si-a-circil","Fang of the Si","Serpent of the Si"]
                 ),
         "Path Leading To A Town" : Room(
             "Path Leading To A Town",
             ["POTION","GOLDEN DANDELION","COIN","ROCK"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            {"NW": "Eido",
+             "S": "Sand Garden"},
+             ["Sashimi Master","Poor Fisherman","Poor Fisherman"]
                 ),
         "Jade Shrine" : Room(
             "Jade Shrine",
             ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE"],
-            {"S": "Dirt Path",
-             "E": "Maru Shrine"}
+            {"N": "Affordable House",
+             "W": "Serpent's Residence"},
+             ["Poor Fisherman"]
                 ),
         "Shrine Of Celebration" : Room(
                     "Shrine Of Celebration",
                     ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE"],
-                    {"S": "Dirt Path",
-                     "E": "Maru Shrine"}
+                    {"W": "Really Expensive House",
+                     "S": "Eido Central Estate"},
+                     ["Sashimi Master","Sashimi Master"]
                         ),
-        "Howling Cavern" : Room(
-            "Howling Cavern",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+        "Crimson Needleworks" : Room(
+            "Crimson Needleworks",
+            ["BURNT WOOD","NEEDLE","NEEDLE","ROCK","STRING","STRING","FISH"],
+            {"W": "Graveyard of Dead Heroes",
+             "NE": "Oscar's Spot",
+             "N": "Shrine Smelling Like Burnt Roses"},
+            ["Vendetta,The Lonesome Tailor"]
                 ),
         "Path With A Flower" : Room(
             "Path With A Flower",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+            {"N": "Fox Shrine",
+             "S": "Large Opening"}
                 ),
         "Lush Cave" : Room(
             "Lush Cave",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+            {"N": "Small Path",
+             "S": "Cave With Water Dripping"},
+             ["Vinelad, The Overgrown"]
                 ),
-        "East Path" : Room(
-            "East Path",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
-                ),
-        "North Path" : Room(
-            "North Path",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+        "South Path" : Room(
+            "South Path",
+            ["COPPER", "PEBBLE", "COPPER","ROCK",],
+            {"N": "Howling Cavern",
+             "S": "Shrine Smelling Like Burnt Roses"},
+             ["Stone Man","Lonesome Cave Diver","Lonesome Cave Diver"]
                 ),
         "Large Opening" : Room(
             "Large Opening",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+            {"E": "Cave With Water Dripping",
+             "N": "Path With A Flower"},
+             ["Rock Golem","Rock Golem","Rock Golem"]
                 ),
         "Small Path" : Room(
                     "Small Path",
                     ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-                    {"B": "Spawnpoint"}
+                    {"E": "Howling Cavern",
+                     "W": "Fox Shrine",
+                     "S": "Lush Cave"}
                         ),
         "Hope Shrine" : Room(
                     "Hope Shrine",
                     ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE"],
-                    {"NE": "Eido"}
+                    {"WS": "Eido",
+                     "E": "Really Expensive House"}
                         ),
         "Cave With Water Dripping" : Room(
             "Cave With Water Dripping",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+            {"W": "Large Opening",
+             "N": "Lush Cave",
+             "S": "Graveyard of Dead Heroes",
+             "E": "Shrine Smelling Like Burnt Roses"}
                 ),
         "Oscar's Spot" : Room(
             "Oscar's Spot",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-            {"W": "Spawnpoint"}
+            {"W": "Shrine Smelling Like Burnt Roses",
+             "SW":"Crimson Needleworks"},
+             ["Sir Oscar the III"]
                 ),
-        "Graveyard Of Dead Heros" : Room(
-                    "Graveyard Of Dead Heros",
+        "Graveyard Of Dead Heroes" : Room(
+                    "Graveyard Of Dead Heroes",
                     ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-                    {"W": "Spawnpoint"}
+                    {"E": "Crimson Needleworks",
+                     "N": "Cave With Water Dripping"},
+                    ["Wara Wayami, Osoroshimono"]
                         ),
         "Shrine Smelling Like Burnt Roses" : Room(
                     "Shrine Smelling Like Burnt Roses",
                     ["TALISMAN","INCENSE","INCENSE","INCENSE",
-                     "PUZZLE","ASHES","ASHES","CHEST"],
-                    {"W": "Spawnpoint"}
+                     "PUZZLE","ASHES","ASHES","PUZZLE"],
+                    {"N": "South Path",
+                     "S": "Crimson Needleworks",
+                     "W": "Cave With Water Dripping",
+                     "E":"Oscar's Spot"},
+                     ["Mountain GOAT","Stone Man"]
                         ),
         "Fox Shrine" : Room(
                     "Fox Shrine",
                     ["TALISMAN","INCENSE","INCENSE","INCENSE",
                      "PUZZLE"],
-                    {"W": "Spawnpoint"}
+                    {"S": "Path With A Flower",
+                     "E": "Small Path"}
                         ),
         "Tranquil Shore" : Room(
                     "Tranquil Shore",
-                    ["SAND", "SAND", "RED SAND","BROKEN OAR","SHARD OF MEMORY"],
+                    ["SAND", "SAND","ASHES", "SAND","BROKEN OAR","SHARD OF MEMORY"],
                     {"E": "Spawnpoint"},
                     ["Dawn, Shadow of Oneself"]#remove the spawnpoint after
                         )                  

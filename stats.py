@@ -1,5 +1,4 @@
-#?
-max_stat = 15
+max_stat = 10
 starting_points = 5
 
 def allocate_points(stats,points):
@@ -35,4 +34,3 @@ def allocate_points(stats,points):
 
     return stats
 
-#Have to get the points to change-got to test for all stats after making points decreaseable

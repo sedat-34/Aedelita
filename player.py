@@ -5,10 +5,10 @@ class Player:
         self.name = name
 
         self.battlestats = {
-            "vit": 0,
-            "str": 0,
-            "int": 0,
-            "agi": 0
+            "vit": 1,
+            "str": 1,
+            "int": 1,
+            "agi": 1
         }
 
         self.inventory = []

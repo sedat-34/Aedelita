@@ -20,7 +20,10 @@ def return_enemy(name):
         "Chief Estate Butler": {"hp": 20,"str": 4},
         "Serpent of the Si": {"hp": 18,"str": 2},
         "Fang of the Si": {"hp": 20,"str": 3},
+        "Miku Nakano": {"hp": 16, "str": 3},
+        "Chiyori": {"hp": 14, "str": 3},
 
+        
         #Howling Cavern regular enemies
         "Stone Man": {"hp": 18, "str": 3},
         "Sir Oscar the III": {"hp": 30, "str": 5},
@@ -28,12 +31,11 @@ def return_enemy(name):
         "Lonesome Cave Diver": {"hp": 15, "str": 1},
         "Mountain GOAT": {"hp": 24,"str": 3},
         "Vendetta,The Lonesome Tailor": {"hp":35, "str": 5},
-        
+        "Vinelad, The Overgrown": {"hp":32, "str": 3},
         
 
         #Tung Town regular enemies
         "Menzai, the Teacher": {"hp": 30, "str": 5},
-        "Miku Nakano": {"hp": 16, "str": 3},
         "Tung Bishop": {"hp": 22, "str": 2},
         "Student With Passion": {"hp": 17, "str": 2},
         "Student With Integrity": {"hp": 15, "str": 2},

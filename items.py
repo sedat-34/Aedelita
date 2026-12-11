@@ -1,15 +1,17 @@
 ITEMS = {
     "ASHES" : {
         "str": 1,
-        "int": 3
+        "int": 3,
+        "vit": -1
     },
     "BAT" : {
-        "str": 3,
+        "str": 2,
         "agi": 1
     },
     "BURNT WOOD" : {
-        "agi": 1,
-        "int": 1
+        "agi": -0.5,
+        "int": 1,
+        "vit": -2
     },
     "BROKEN HILT" : {
         "str": 1,
@@ -19,6 +21,7 @@ ITEMS = {
     },
     "ROCK" : {
         "str": 1,
+        "agi": -1
     },
     "STICK" : {
         "str": 1,
@@ -30,20 +33,19 @@ ITEMS = {
         "str": 2,
     },
     "TALISMAN" : {
-        "str": 1,
-        "int": 3
+        "int": 2,
+        "vit": 1
     },
     "INCENSE" : {
-        "str": 1,
         "int": 1,
-        "agi": 1,
         "vit": 1,
     },
     "WOODEN SWORD" : {
         "str": 2,
     },
-    "GI" : {#Bu ne bilmiyorum Berke, lütfen statını uygun bir şey yap. -Sedat, 11 Aralık.
-        "str": 1,
+    "GI" : {
+        "str": 0.6,
+        "vit": 1
     },
     "SHARD OF MEMORY" : {
         "str": 2,
@@ -53,6 +55,43 @@ ITEMS = {
     },
     "BOOK" : {
         "int": 3
+    },
+    "STRING" :{
+        "vit": 1,
+        "str": 1,
+        "agi": -1
+    },
+    "COPPER":{
+        "int": 1,
+        "agi": 1,
+        "str": -1
+    },
+    "NEEDLE" : {
+        "str": 1,
+        "agi": 0.2
+    },
+    "VENOM" : {
+        "vit": -0.8,
+        "str" : 2
+    },
+    "GOLDEN DANDELION" : {
+        "vit": 4,
+        "str": -0.5,
+        "int": 0.5
+    },
+    "FRESH GRASS" : {
+        "agi": 1
+    },
+    "FILES": {
+        "int": 1
+    },
+    "SAND" : {
+        "agi": 1,
+        "int": -0.1
+    },
+    "BROKEN OAR" : {
+        "str": 0.3,
+        "vit": -0.2
     },
     "PEBBLE" : {
         "str": 1,
