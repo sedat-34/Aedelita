@@ -76,7 +76,7 @@ def return_rooms():
             ["FILES","FILES","SHARD OF MEMORY","BOOK","BOOK","PUZZLE"],
             {"NW": "Big Hut",
             "?": "Tranquil Shore",
-            "BACK": "Tung Town"},
+            "BACK": "TUNG TOWN"},
             ["Tung Knight","Tung Knight","Tung Knight","Tung Knight","Dirk, de Zachte Vuist"]
                         ),
         "Howling Cavern" : Room(
