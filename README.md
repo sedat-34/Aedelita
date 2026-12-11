@@ -5,8 +5,9 @@ By Sedat Arıtürk, Berke Kıroğulları and Güney Berçem
 How to play:
 
 1) Run python main.py in a terminal of your choosing (Python version 3.14+)
-2) When the story is being laid out or dialogue is being spoken, press ENTER to proceed in the text.
-3) Follow in-game instructions
+2) Ensure the terminal window can enter fullscreen. Some help screens may be unreadable on smaller windows.
+3) When the story is being laid out or dialogue is being spoken, press ENTER to proceed in the text.
+4) Follow in-game instructions
 
 Credits:
 
