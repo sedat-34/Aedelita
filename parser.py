@@ -37,7 +37,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                         while "PUZZLE" in currentRoom.contents:#Account for cases where someone may have added extra puzzle items, restricts to 1 puzzle per room.
                             currentRoom.contents.remove("PUZZLE")
                         print("You attempt to solve the puzzle...")
-                        puzzlescore = playerchar.roll("int")
+                        puzzlescore = self.player.roll("int")
                         if puzzlescore > 10: #Fair roll. Needs the multiplier to land on 2 for a 5/5/5/5 balanced build.
                             print("Success! Add functionality to success tomorrow.")
                         else:
