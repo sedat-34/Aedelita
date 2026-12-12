@@ -105,11 +105,10 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                             #Storyline Check is handled internally in the StoryLineObj as it is static
                             StoryReaderObj.printStory(self.currentRoomKey)
                             #Bossroom Check is handled explicitly in the parser due to its more dynamic nature and dependency on combat.
-                            if BossEventsObj.checkBossroom(self.currentRoomKey):
-                                dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey]
+                            if BossEventsObj.checkBossroom(self.currentRoomKey):#Check if the current room is a boss room).
+                                dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey] #Boss' name as a string
                                 if dictatedEnemy in self.currentRoom.enemies:
-                                    trueEnemy = combat.return_enemy(dictatedEnemy)
-                                    success = combat.start_fight(self.player, trueEnemy)
+                                    success = combat.start_fight(self.player, combat.return_enemy(dictatedEnemy))
                                     if success == "VICTORY":
                                         self.currentRoom.enemies.remove(dictatedEnemy)
                                 else:
