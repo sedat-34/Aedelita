@@ -2,11 +2,11 @@ from player import Player
 from parser import Parser as PARSER
 import stats
 
-with open("storyline.txt", "r") as storyfile:
-    story = storyfile.read()
-    story = [y for y in (x.strip() for x in story.splitlines()) if y ]
-    for i in range(0,8):
-        input(story[i])
+from storyevents import StoryReader
+
+StoryReaderObj = StoryReader()
+
+StoryReaderObj.printStory("Startup")
 
 print("Care to elaborate on what your new alias will be:")
 while True:
