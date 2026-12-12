@@ -100,17 +100,20 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 exit += f" {command_list[i+1]}"
                         if exit in currentRoom.exits.keys():
                             self.currentRoomKey = currentRoom.exits[exit]
+                            self.currentRoom = self.rooms[self.currentRoomKey]
                             print(f"You are now in {self.currentRoomKey}")
+                            #Storyline Check is handled internally in the StoryLineObj as it is static
+                            StoryReaderObj.printStory(self.currentRoomKey)
+                            #Bossroom Check is handled explicitly in the parser due to its more dynamic nature and dependency on combat.
                             if BossEventsObj.checkBossroom(self.currentRoomKey):
                                 dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey]
-                                print(dictatedEnemy, self.rooms[self.currentRoomKey].enemies)
-                                if dictatedEnemy in self.rooms[self.currentRoomKey].enemies:#Has to be explicit, self.currentroom is not updated yet.:
+                                if dictatedEnemy in self.currentRoom.enemies:
                                     trueEnemy = combat.return_enemy(dictatedEnemy)
                                     success = combat.start_fight(self.player, trueEnemy)
                                     if success == "VICTORY":
-                                        self.rooms[self.currentRoomKey].enemies.remove(dictatedEnemy)
+                                        self.currentRoom.enemies.remove(dictatedEnemy)
                                 else:
-                                    print("A boss event is registered for this room, but the specified boss creature was not found in the current Room()!")
+                                    print("A bossfight is registered for this room in BossEventsObj...\nBut the specified boss creature was not found in the current Room()!")
                                     
                         else:
                             print("You can't go that way.\nTry using GO without a direction.")
