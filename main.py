@@ -2,11 +2,11 @@ from player import Player
 from parser import Parser as PARSER
 import stats
 
-from storyevents import StoryReader
+from events import StoryReader
 
 StoryReaderObj = StoryReader()
 
-StoryReaderObj.printStory("Startup")
+StoryReaderObj.printStory("Spawnpoint")
 
 print("Care to elaborate on what your new alias will be:")
 while True:

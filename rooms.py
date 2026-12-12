@@ -8,7 +8,16 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
-             "E": "Eido"},
+             "E": "Eido",
+             "TEST": "TestRoom"},
+             ["Si-a-circil",],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
+             ),
+        "TestRoom" : Room(
+            "Spawnpoint", 
+            ["PIRATETOKEN",
+            "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
+             "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
+             {"UNTEST": "Spawnpoint"},
              ["Si-a-circil",],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
              ),
         "TUNG TOWN" : Room(

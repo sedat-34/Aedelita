@@ -2,6 +2,10 @@ import rooms
 import random
 import combat
 from items import useItem
+from events import StoryReader, BossEvents
+StoryReaderObj = StoryReader()
+BossEventsObj = BossEvents()
+StoryReaderObj.storylineEvents.pop("Spawnpoint")
 class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
         self.rooms = rooms.return_rooms()
@@ -97,6 +101,17 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                         if exit in currentRoom.exits.keys():
                             self.currentRoomKey = currentRoom.exits[exit]
                             print(f"You are now in {self.currentRoomKey}")
+                            if BossEventsObj.checkBossroom(self.currentRoomKey):
+                                dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey]
+                                print(dictatedEnemy, self.rooms[self.currentRoomKey].enemies)
+                                if dictatedEnemy in self.rooms[self.currentRoomKey].enemies:#Has to be explicit, self.currentroom is not updated yet.:
+                                    trueEnemy = combat.return_enemy(dictatedEnemy)
+                                    success = combat.start_fight(self.player, trueEnemy)
+                                    if success == "VICTORY":
+                                        self.rooms[self.currentRoomKey].contents.remove(dictatedEnemy)
+                                else:
+                                    print("A boss event is registered for this room, but the specified boss creature was not found in the current Room()!")
+                                    
                         else:
                             print("You can't go that way.\nTry using GO without a direction.")
                     else:
