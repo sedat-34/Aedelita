@@ -113,5 +113,6 @@ def useItem(player, item):
         player.inventory.remove("CHEST")
     elif item == "PUZZLE":
         print("This PUZZLE shouldn't be in your inventory.")
+        player.inventory.remove("PUZZLE")
     else:
         applyStat(player, item)

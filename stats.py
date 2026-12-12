@@ -9,6 +9,7 @@ def allocate_points(stats,points):
         print("  Intelligence:", stats["int"])
         print("  Agility:", stats["agi"])
         print("Points left:", points)
+        print("Maximum points per stat:", max_stat)
         
         choice = input("Type str, vit, int OR agi: ").lower()
         if choice not in stats:
@@ -27,6 +28,9 @@ def allocate_points(stats,points):
             continue
         elif amount > points:
             print("You don't have enough points for that. You only have", points)
+            continue
+        elif amount + stats[choice] > max_stat:
+            print("That surpasses the amount of points you can allocate.")
             continue
         else:
             stats[choice] = stats[choice] + amount
