@@ -10,7 +10,6 @@ def return_rooms():
              "S": "Howling Cavern",
              "E": "Eido",
              "TEST": "TestRoom"},
-             ["Si-a-circil",],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
              ),
         "TestRoom" : Room(
             "Spawnpoint", 
@@ -18,7 +17,7 @@ def return_rooms():
             "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
              {"UNTEST": "Spawnpoint"},
-             ["Si-a-circil",],#Combati denemek için spawnpointe bir enemy ekledim. Sonra silin. -Sedat 8 Aralık.
+             ["Si-a-circil",],
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",

@@ -108,7 +108,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                     trueEnemy = combat.return_enemy(dictatedEnemy)
                                     success = combat.start_fight(self.player, trueEnemy)
                                     if success == "VICTORY":
-                                        self.rooms[self.currentRoomKey].contents.remove(dictatedEnemy)
+                                        self.rooms[self.currentRoomKey].enemies.remove(dictatedEnemy)
                                 else:
                                     print("A boss event is registered for this room, but the specified boss creature was not found in the current Room()!")
                                     
