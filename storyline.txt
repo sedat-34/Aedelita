@@ -8,7 +8,7 @@ But the war inside the ronin's heart was still ongoing.
 He fought and fought until eventually the ronin's name was lost to time.
 
 
-#boss fight lines:
+enemy fight lines:
 
 Vendetta,The Lonesome Tailor:
 You dare to venture upon my needleworks, then I shall destroy you until you are nothing but crimson mist
@@ -17,3 +17,22 @@ Si-a-circil:
 Awash in the yearning moonlight, I'll hew your throat and claim the breath that remains!
 
 Khan Ye, Ruler of Humanity:
+They say kids see ghosts...Let's see if they'll see yours as I defeat you
+
+Wara Wayami, Osoroshimono:
+All succumb to sickness...Thus all shall fall.
+
+Dirk, de Zachte Vuist:
+Allow me to show you the art of the Gentle Fist.
+
+Oboromaru, The Master:
+Have you seen my student..? He's been missing for some time now...Anyways let's fight.
+
+Sir Oscar the III:
+You cannot reason with a tiger when your head is in it's mouth. Get ready to see my Savage Tigerslayer's Perfected Flurry of Blades
+
+Menzai, the Teacher:
+A journey of a thousand miles begins beneath your feet...But do your actions speak louder than your words?
+
+Student With Depression:
+O blessed shrine please allow me to be strong enough just like my master...
