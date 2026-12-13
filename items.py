@@ -164,6 +164,21 @@ ITEMS = {
     "SUNDOWN":{
         "str":-8,
         "vit":-8
+    },
+    "PENUMBRA":{
+        "str": -6,
+        "vit": -4,
+        "int": 8
+    },
+    "VAMPIRE MASK":{
+        "vit":5,
+        "str":3,
+        "agi":-5
+    },
+    "GUN":{
+        "str": 6,
+        "agi": -2,
+        "int":-2
     }
 }
 
