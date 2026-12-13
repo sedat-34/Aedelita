@@ -122,14 +122,13 @@ def start_fight(playerchar, enemy):
             if enemy["name"] == "Dawn, Shadow of Oneself":
                 input("Hah, if I would've known all the others before me were this weak... ")
                 input("I might've gone easy on you.")
-            print("Game over... YOU LOSE.")
             exit()
     print(f"You defeated {enemy["name"]}!")
     if enemy["name"] == "Dawn, Shadow of Oneself":
         input("If I'm defeated then...")
         input("I have failed as the last protector of humanity...")
         input("Thus the world was covered darkness...")
-        print("GAME OVER: YOU WIN!")
-        print("See README.md for feature credits")     
+        input("GAME OVER: YOU WIN!")
+        input("See README.md for feature credits")     
         exit()
     return "VICTORY"

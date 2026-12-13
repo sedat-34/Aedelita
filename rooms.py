@@ -7,7 +7,8 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
-             "E": "Eido"},
+             "E": "Eido",
+             "?": "Tranquil Shore"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
