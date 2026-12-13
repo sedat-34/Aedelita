@@ -14,7 +14,7 @@ while True:
     confirm = input(f"So you would like to be called {name}? (y/n)")
     if confirm.lower() == "y":
         playerchar = Player(name)
-        print("Very well, you new alias is indeed... interesting.")
+        print("Very well, your new alias is indeed... interesting.")
         break
     else:
         print("Then, what is your true name?")

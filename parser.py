@@ -1,10 +1,13 @@
-import rooms
 import random
+import rooms
 import combat
+
 from items import useItem
+
 from events import StoryReader, BossEvents
 StoryReaderObj = StoryReader()
 BossEventsObj = BossEvents()
+
 StoryReaderObj.storylineEvents.pop("Spawnpoint")
 class Parser: #Oyuncunun bulunduğu odayla etkileşimi, 
     def __init__(self, playerchar, currentRoomKey = "Spawnpoint"):
@@ -109,8 +112,9 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey] #Boss' name as a string
                                 if dictatedEnemy in self.currentRoom.enemies:
                                     success = combat.start_fight(self.player, combat.return_enemy(dictatedEnemy))
-                                    if success == "VICTORY":
+                                    if success == "VICTORY" or success == "ESCAPED":
                                         self.currentRoom.enemies.remove(dictatedEnemy)
+                                        BossEventsObj.bossroomDict.pop(dictatedEnemy)
                                 else:
                                     print("A bossfight is registered for this room in BossEventsObj...\nBut the specified boss creature was not found in the current Room()!")
                                     
