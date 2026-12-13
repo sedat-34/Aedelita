@@ -3,19 +3,19 @@ class StoryReader:
         self.storyArray = [""]
         self.storylineEvents = {
             "Spawnpoint": {"start": 0, "end": 9},
-            "Crimson Needleworks": {"start":12, "end": 13},
-            "Maru Shrine":{"start":36,"end": 37},
-            "Eido Central Estate":{"start":18, "end": 19},
-            "Serpent's Residence":{"start":15, "end": 16},
-            "Oscar's Spot":{"start":30, "end": 31},
-            "Lush Cave":{"start":27, "end": 28},
-            "Busy Dojo":{"start":33, "end": 34},
-            "Chieftain's Office":{"start":24, "end":25},
-            "Graveyard Of Dead Heroes":{"start":21, "end":22},
-            "Eido":{"start":50, "end":52},
-            "TUNG TOWN":{"start":54, "end":56},
-            "Howling Cavern":{"start":58, "end":60},
-            "Tranquil Shore":{"start":62, "end":68}
+            "Crimson Needleworks": {"start":14, "end": 15},
+            "Maru Shrine":{"start":38,"end": 39},
+            "Eido Central Estate":{"start":20, "end": 21},
+            "Serpent's Residence":{"start":17, "end": 18},
+            "Oscar's Spot":{"start":32, "end": 33},
+            "Lush Cave":{"start":29, "end": 30},
+            "Busy Dojo":{"start":35, "end": 36},
+            "Chieftain's Office":{"start":26, "end":27},
+            "Graveyard Of Dead Heroes":{"start":23, "end":24},
+            "Eido":{"start":52, "end":54},
+            "TUNG TOWN":{"start":56, "end":58},
+            "Howling Cavern":{"start":60, "end":62},
+            "Tranquil Shore":{"start":64, "end":70}
         }
         with open("storyline.txt") as f:
             self.storyArray = f.read().strip().splitlines()
