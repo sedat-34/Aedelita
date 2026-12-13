@@ -1,4 +1,17 @@
 import random
+
+UNRUNNABLES = [
+    "Dawn, Shadow of Oneself", 
+    "Khan Ye, Ruler of Humanity",
+    "Wara Wayami, Osoroshimono",
+    "Dirk, de Zachte Vuist",
+    "Si-a-circil",
+    "Vendetta,The Lonesome Tailor",
+    "Vinelad, The Overgrown",
+    "Sir Oscar the III",
+    "Menzai, the Teacher",
+]
+
 def return_enemy(name):
     ENEMIES = {
         #Final Boss
@@ -84,14 +97,20 @@ def start_fight(playerchar, enemy):
             else:
                 print("You appear to be out of POTIONs")
         elif action == "RUN":
-            escape = random.randint(1,10) + playerchar.battlestats["agi"]
-            if escape >= 10:
-                print("You successfully escaped from", enemy["name"] + "!")
-                return "ESCAPED"
+            if enemy["name"] in UNRUNNABLES:
+                if enemy["name"] == "Dawn, Shadow of Oneself":
+                    print("Dawn, Shadow of Oneself:\nYou may have run before...\nBut you cannot RUN from your destiny!")
+                else:
+                    print("You're in a bossfight...\nCan't RUN!")
             else:
-                edmg = random.randint(1,5) * enemy["str"]
-                player_hp = player_hp - edmg
-                print(f"You failed to escape and {enemy["name"]} dealt {edmg} damage to you!")
+                escape = random.randint(1,10) + playerchar.battlestats["agi"]
+                if escape >= 10:
+                    print("You successfully escaped from", enemy["name"] + "!")
+                    return "ESCAPED"
+                else:
+                    edmg = random.randint(1,5) * enemy["str"]
+                    player_hp = player_hp - edmg
+                    print(f"You failed to escape and {enemy["name"]} dealt {edmg} damage to you!")
 
         else:
             print("Invalid action. Please choose ATTACK, INVENTORY, HEAL, or RUN")
@@ -101,4 +120,3 @@ def start_fight(playerchar, enemy):
             return "DEFEATED"
     print(f"You defeated {enemy["name"]}!")        
     return "VICTORY"
-
