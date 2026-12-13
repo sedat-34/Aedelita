@@ -8,7 +8,7 @@ def return_rooms():
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
              "E": "Eido",
-             "A": "Tranquil Shore"},
+             "?": "Tranquil Shore"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
