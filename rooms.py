@@ -12,7 +12,7 @@ def return_rooms():
              "TEST": "TestRoom"},
              ),
         "TestRoom" : Room(
-            "Spawnpoint", 
+            "TestRoom", 
             ["PIRATETOKEN",
             "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
@@ -111,7 +111,7 @@ def return_rooms():
             ["POTION","PUZZLE"],
             {"S": "Jade Shrine",
              "E": "Eido Central Estate"},
-             ["Chiyo","Chiyori",""]
+             ["Chiyo","Chiyori"]
                 ),
         "Eido Central Estate" : Room(
             "Eido Central Estate",
@@ -159,7 +159,7 @@ def return_rooms():
         "Crimson Needleworks" : Room(
             "Crimson Needleworks",
             ["BURNT WOOD","NEEDLE","NEEDLE","ROCK","STRING","STRING","FISH"],
-            {"W": "Graveyard of Dead Heroes",
+            {"W": "Graveyard Of Dead Heroes",
              "NE": "Oscar's Spot",
              "N": "Shrine Smelling Like Burnt Roses"},
             ["Vendetta,The Lonesome Tailor"]
@@ -209,7 +209,7 @@ def return_rooms():
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
             {"W": "Large Opening",
              "N": "Lush Cave",
-             "S": "Graveyard of Dead Heroes",
+             "S": "Graveyard Of Dead Heroes",
              "E": "Shrine Smelling Like Burnt Roses"}
                 ),
         "Oscar's Spot" : Room(
