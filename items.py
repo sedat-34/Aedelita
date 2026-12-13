@@ -104,8 +104,7 @@ def applyStat(player, item):
     else:
         for stat in ITEMS[item]:
             player.battlestats[stat] += ITEMS[item][stat]
-        for stat in list(player.battlestats.keys()):
-            player.battlestats[stat] = max(stat, 0)
+            player.battlestats[stat] = max(player.battlestats[stat], 0)
         print(f"Absorbed the {item}!\nCheck your upgraded STATS.")
     player.inventory.remove(item)
 
