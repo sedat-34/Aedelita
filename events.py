@@ -19,7 +19,8 @@ class StoryReader:
 class BossEvents:
     def __init__(self):
         self.bossroomDict = {
-            "TestRoom": "Si-a-circil"
+            "TestRoom": "Si-a-circil",
+            "Crimson Needleworks": "Vendetta,The Lonesome Tailor"
         }
     def checkBossroom(self, key):
         if key in list(self.bossroomDict.keys()):
