@@ -130,9 +130,12 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                         else:
                             print("You can't go that way.\nTry using GO without a direction.")
                     else:
-                        print("You look for exits and see the following:")
-                        for direction, room in currentRoom.exits.items():
-                            print(f"{direction}: {room}")
+                        if len(currentRoom.exits) > 0:
+                            print("You look for exits and see the following:")
+                            for direction, room in currentRoom.exits.items():
+                                print(f"{direction}: {room}")
+                        else:
+                            print("You looked for exits...\nIt seems you can't GO away from your destiny.")
                     
 
                 case "HELP":
