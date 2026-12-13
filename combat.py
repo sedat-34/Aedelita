@@ -20,43 +20,44 @@ def return_enemy(name):
         "Dawn, Shadow of Oneself": {"hp": 60, "str": 8},
 
         #Bosses
-        "Khan Ye, Ruler of Humanity": {"hp": 40, "str": 6},#Eido Boss
-        "Wara Wayami, Osoroshimono": {"hp": 40, "str": 6},#Howling Cavern Boss
-        "Dirk, de Zachte Vuist": {"hp": 40, "str": 4},#Tung Town Boss
+        "Khan Ye, Ruler of Humanity": {"hp": 50, "str": 6},#Eido Boss
+        "Wara Wayami, Osoroshimono": {"hp": 50, "str": 6},#Howling Cavern Boss
+        "Dirk, de Zachte Vuist": {"hp": 50, "str": 4},#Tung Town Boss
 
         #Eido regular enemies
-        "Si-a-circil": {"hp": 30 , "str": 5},
-        "Chiyo": {"hp": 12, "str": 3},
-        "Vault-urr": {"hp": 11, "str": 2},
-        "Futaba": {"hp": 9, "str": 3},
+        "Si-a-circil": {"hp": 40 , "str": 5},
+        "Chiyo": {"hp": 28, "str": 3},
+        "Vault-urr": {"hp": 21, "str": 2},
+        "Futaba": {"hp": 100, "str": 0},
         "Poor Fisherman":{"hp": 10, "str": 1},
-        "Sashimi Master": {"hp": 17, "str": 3},
-        "Estate Butler": {"hp": 15,"str": 2},
-        "Chief Estate Butler": {"hp": 20,"str": 4},
-        "Serpent of the Si": {"hp": 18,"str": 2},
-        "Fang of the Si": {"hp": 20,"str": 3},
-        "Miku Nakano": {"hp": 16, "str": 3},
-        "Chiyori": {"hp": 14, "str": 3},
+        "Sashimi Master": {"hp": 18, "str": 3},
+        "Estate Butler": {"hp": 20,"str": 2},
+        "Chief Estate Butler": {"hp": 23,"str": 4},
+        "Serpent of the Si": {"hp": 28,"str": 2},
+        "Fang of the Si": {"hp": 25,"str": 3},
+        "Miku Nakano": {"hp": 26, "str": 3},
+        "Chiyori": {"hp": 24, "str": 3},
 
         
         #Howling Cavern regular enemies
-        "Stone Man": {"hp": 18, "str": 3},
-        "Sir Oscar the III": {"hp": 30, "str": 5},
+        "Stone Man": {"hp": 22, "str": 3},
+        "Sir Oscar the III": {"hp": 40, "str": 5},
         "Rock Golem": {"hp": 17, "str": 3},
-        "Lonesome Cave Diver": {"hp": 15, "str": 1},
+        "Lonesome Cave Diver": {"hp": 13, "str": 1},
         "Mountain GOAT": {"hp": 24,"str": 3},
-        "Vendetta,The Lonesome Tailor": {"hp":35, "str": 5},
-        "Oboromaru, The Master": {"hp":32, "str": 3},
+        "Vendetta,The Lonesome Tailor": {"hp":40, "str": 5},
+        "Oboromaru, The Master": {"hp":38, "str": 5},
+        "Ox Of The Crimson Moon":{"hp":30, "str":3},
         
 
         #Tung Town regular enemies
-        "Menzai, the Teacher": {"hp": 30, "str": 5},
-        "Tung Bishop": {"hp": 22, "str": 2},
+        "Menzai, the Teacher": {"hp": 45, "str": 5},
+        "Tung Bishop": {"hp": 24, "str": 2},
         "Student With Passion": {"hp": 17, "str": 2},
         "Student With Integrity": {"hp": 15, "str": 2},
         "Determined Student": {"hp": 20, "str": 3},
         "Student With Depression": {"hp": 10, "str": 1},
-        "Tung Knight": {"hp":22, "str": 4}
+        "Tung Knight": {"hp":28, "str": 3.5}
         #Regular enemyler adı geçen final mekanlara giden yolda encounterlanabilen enemyler.
     }
 

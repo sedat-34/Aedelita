@@ -2,7 +2,7 @@ class StoryReader:
     def __init__(self):
         self.storyArray = [""]
         self.storylineEvents = {
-            "Spawnpoint": {"start": 0, "end": 7},
+            "Spawnpoint": {"start": 0, "end": 9},
             "Crimson Needleworks": {"start":12, "end": 13},
             "Maru Shrine":{"start":36,"end": 37},
             "Eido Central Estate":{"start":18, "end": 19},
@@ -11,7 +11,11 @@ class StoryReader:
             "Lush Cave":{"start":27, "end": 28},
             "Busy Dojo":{"start":33, "end": 34},
             "Chieftain's Office":{"start":24, "end":25},
-            "Graveyard Of Dead Heroes":{"start":21, "end":22}
+            "Graveyard Of Dead Heroes":{"start":21, "end":22},
+            "Eido":{"start":50, "end":52},
+            "TUNG TOWN":{"start":54, "end":56},
+            "Howling Cavern":{"start":58, "end":60},
+            "Tranquil Shore":{"start":62, "end":68}
         }
         with open("storyline.txt") as f:
             self.storyArray = f.read().strip().splitlines()
@@ -28,7 +32,6 @@ class StoryReader:
 class BossEvents:
     def __init__(self):
         self.bossroomDict = {
-            "TestRoom": "Si-a-circil",
             "Crimson Needleworks": "Vendetta,The Lonesome Tailor",
             "Maru Shrine":"Student With Depression",
             "Eido Central Estate":"Khan Ye, Ruler of Humanity",

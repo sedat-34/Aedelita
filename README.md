@@ -26,6 +26,8 @@ Berke Kıroğulları:
 * Stat allocation
 * Room & item design
 * Storyline design
+    * rooms storyline
+    * enemy text
 * Enemy design
 
 Güney Berçem:

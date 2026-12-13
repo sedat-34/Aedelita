@@ -3,7 +3,7 @@ from random import randint
 ITEMS = {
     "ASHES" : {
         "str": 1,
-        "int": 3,
+        "int": -1,
         "vit": -1
     },
     "BAT" : {
@@ -11,15 +11,17 @@ ITEMS = {
         "agi": 1
     },
     "BURNT WOOD" : {
-        "agi": -0.5,
-        "int": 1,
+        "agi": 1,
+        "str": 1,
         "vit": -2
     },
     "BROKEN HILT" : {
         "str": 1,
+        "vit": -1
     },
     "ARROW HEAD" : {
         "str": 1,
+        "vit":-1
     },
     "ROCK" : {
         "str": 1,
@@ -46,7 +48,7 @@ ITEMS = {
         "str": 2,
     },
     "GI" : {
-        "str": 0.6,
+        "str": 1,
         "vit": 1
     },
     "SHARD OF MEMORY" : {
@@ -70,16 +72,17 @@ ITEMS = {
     },
     "NEEDLE" : {
         "str": 1,
-        "agi": 0.2
+        "agi": 1,
+        "vit":-1
     },
     "VENOM" : {
-        "vit": -0.8,
+        "vit": -2,
         "str" : 2
     },
     "GOLDEN DANDELION" : {
         "vit": 4,
-        "str": -0.5,
-        "int": 0.5
+        "str": -1,
+        "int": 1
     },
     "FRESH GRASS" : {
         "agi": 1
@@ -89,22 +92,76 @@ ITEMS = {
     },
     "SAND" : {
         "agi": 1,
-        "int": -0.1
+        "int": -1
     },
     "BROKEN OAR" : {
-        "str": 0.3,
-        "vit": -0.2
+        "str": 1,
+        "vit": -1
     },
     "PEBBLE" : {
         "str": 1,
     },
     "DUALITY": {
-            "vit": 1.3,
-            "str": -0.5
+            "vit": 2,
+            "str": -2
         },
     "VERITY": {
         "int": 3,
+        "vit":2
+    },
+    "CLOTHING":{
+        "vit": 1
+    },
+    "CLOTH":{
+        "vit":1
+    },
+    "IRON ARMOR":{
+        "vit":2
+    },
+    "TRUE KNIFE":{
+        "str":2
+    },
+    "HEART LOCKET":{
+        "vit":2
+    },
+    "ACTUAL HEART":{
+    "vit": 2,
+    "agi":-1,
+    "str":-1
+    },
+    "GREAT HAMMER":{
+        "str":2
+    },
+    "NAIL":{
+        "str": 1,
         "vit":-1
+    },
+    "COIN":{
+        "int":1,
+        "agi":-1
+    },
+    "COUGHING BABY":{
+        "str":-1,
+        "vit":-1
+    },
+    "RIDICULOUS GRIT":{
+        "str":1,
+        "vit":1
+    },
+    "PIECE OF CRIMSON CLOTHING":{
+        "str":2,
+        "vit":2
+    },
+    "CLAWS":{
+        "str":2
+    },
+    "DAWNBREAK":{
+        "str":3,
+        "vit":3
+    },
+    "SUNDOWN":{
+        "str":-3,
+        "vit":-3
     }
 }
 

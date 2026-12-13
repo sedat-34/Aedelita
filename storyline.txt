@@ -6,6 +6,8 @@ Everybody the ronin knew and everything he had was gone.
 Eventually the war had come to an end.
 But the war inside the ronin's heart was still ongoing.
 He fought and fought until eventually the ronin's name was lost to time.
+Now the ronin was nothing but an empty shell.
+Fighting to feed from their hunger.
 
 
 enemy fight lines:
@@ -36,3 +38,34 @@ A journey of a thousand miles begins beneath your feet...But do your actions spe
 
 Student With Depression:
 O blessed shrine please allow me to be strong enough just like my master...
+
+Dawn, Shadow of Oneself:
+Dawn(victory)== 
+Tchah, if I would've known all the others before me were this weak... I might've gone easy on you
+
+Dawn(loss)== 
+If I'm defeated then...
+I have failed as the last protector of humanity...
+Thus the world was covered darkness...
+
+Open world discovery dialog
+
+Eido:
+Bustling city that specializes in fishing and mercenaries. 
+This city is under the rule of the self proclaimed genius Khan Ye...
+
+TUNG TOWN:
+A poor religious town left on worshipping their dead deity.
+Ruled by the last user of the proclaimed Gentle Fist...
+
+Howling Cavern:
+A place where there is always someone worse that lurks in the dark.
+Be careful of catching a certain sickness...
+
+Tranquil Shore:
+A silent shore with waves crashing down...
+Dawnbreak can be seen approaching on the horizon...
+A certain silhouette can be seen blocking your path...
+You feel a way you have never felt before...
+Is it fear, or hunger...
+Only time shall tell.

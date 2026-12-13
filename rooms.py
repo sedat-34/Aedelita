@@ -7,8 +7,7 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
-             "E": "Eido",
-             "?": "Tranquil Shore"},
+             "E": "Eido"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
@@ -20,7 +19,7 @@ def return_rooms():
         ),
         "Small Hut" : Room(
             "Small Hut",
-            ["BAT", "BAT", "FISH", "FISH", "SPEAR", "STICK"],
+            ["BAT", "BAT", "FISH", "FISH", "SPEAR", "STICK","CLOTH"],
             {"S": "Dirt Path",
              "E": "Maru Shrine"},
              ["Student With Integrity"]
@@ -34,7 +33,7 @@ def return_rooms():
                 ),
                 "Grass Path" : Room(
             "Grass Path",
-            ["FRESH GRASS", "FRESH GRASS", "CHEST"],
+            ["FRESH GRASS", "FRESH GRASS", "CHEST","GOLDEN DANDELION"],
             {"NW": "Tung Shrine",
              "SW": "TUNG TOWN",
              "NE": "Busy Dojo"},
@@ -42,21 +41,21 @@ def return_rooms():
                 ),
         "Busy Dojo" : Room(
             "Busy Dojo",
-            ["WOODEN SWORD","GI"],
+            ["WOODEN SWORD","GI","CLOTH","CLOTH","GI","WOODEN SWORD","IRON ARMOR"],
             {"SW": "Grass Path",
              "N": "Big Hut"},
              ["Student With Integrity","Determined Student","Determined Student","Menzai, the Teacher"]
                 ),
         "Dirt Path" : Room(
             "Dirt Path",
-            ["CHEST", "ROCK","ROCK"],
+            ["CHEST","ROCK","ROCK"],
             {"S": "TUNG TOWN",
              "N": "Small Hut"},
              ["Student With Depression"]
                 ),
         "Big Hut" : Room(
             "Big Hut",
-            ["ROCK"],
+            ["ROCK","CHEST","PUZZLE","POTION","CLOTH","CLOTHING","CLOTH","NEEDLE"],
             {"S": "Busy Dojo",
              "SE": "Chieftain's Office",
              "W": "Maru Shrine"},
@@ -64,7 +63,7 @@ def return_rooms():
                 ),
         "Tung Shrine" : Room(
             "Tung Shrine",
-            ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE","PIRATETOKEN"],
+            ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE"],
             {"SE": "Grass Path"},
             ["Tung Bishop","Tung Bishop","Tung Knight"]
                 ),
@@ -78,7 +77,7 @@ def return_rooms():
                         ),
         "Howling Cavern" : Room(
             "Howling Cavern",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK","ARROW HEAD"],
+            ["IRON ARMOR", "PEBBLE", "IRON ARMOR","ROCK","ARROW HEAD"],
             {"N": "Spawnpoint",
              "S": "South Path",
              "W": "Small Path"}
@@ -92,21 +91,21 @@ def return_rooms():
                 ),
         "Really Expensive House" : Room(
             "Really Expensive House",
-            ["POTION","PUZZLE"],
+            ["POTION","PUZZLE","CHEST","CLOTH","CLOTH","CLOTHING","CLOTHING","CLOTHING","CHEST",],
             {"E": "Shrine Of Celebration",
              "W": "Hope Shrine"},
              ["Futaba","Miku Nakano"]
                 ),
         "Affordable House" : Room(
             "Affordable House",
-            ["POTION","PUZZLE"],
+            ["POTION","PUZZLE","CHEST","CHEST","CLOTHING","CLOTH"],
             {"S": "Jade Shrine",
              "E": "Eido Central Estate"},
              ["Chiyo","Chiyori"]
                 ),
         "Eido Central Estate" : Room(
             "Eido Central Estate",
-            ["POTION","SHARD OF MEMORY"],
+            ["POTION","SHARD OF MEMORY","CHEST","CHEST","POTION"],
             {"W": "Affordable House",
              "N": "Shrine Of Celebration",
              "BACK": "Eido"},
@@ -114,21 +113,22 @@ def return_rooms():
                 ),
         "Sand Garden" : Room(
             "Sand Garden",
-            ["POTION","PUZZLE","SAND","SAND","ROCK"],
+            ["POTION","PUZZLE","ROCK","SAND","SAND","ROCK","SAND","SAND","SAND","SAND"],
             {"N": "Path Leading To A Town",
              "E": "Serpent's Residence"},
              ["Estate Butler","Estate Butler","Serpent of the Si"]
                 ),
         "Serpent's Residence" : Room(
             "Serpent's Residence",
-            ["POTION","PUZZLE","VENOM","VENOM","POTION"],
+            ["POTION","PUZZLE","VENOM","VENOM","POTION","CLOTH","CLOTH","CLOTHING","CLOTH","CLOTHING","CLOTHING",
+            "CLOTH","CHEST","POTION","POTION"],
             {"W": "Sand Garden",
              "E": "Jade Shrine"},
              ["Si-a-circil","Fang of the Si","Serpent of the Si"]
                 ),
         "Path Leading To A Town" : Room(
             "Path Leading To A Town",
-            ["POTION","GOLDEN DANDELION","COIN","ROCK"],
+            ["POTION","GOLDEN DANDELION","CHEST","ROCK"],
             {"NW": "Eido",
              "S": "Sand Garden"},
              ["Sashimi Master","Poor Fisherman","Poor Fisherman"]
@@ -142,14 +142,14 @@ def return_rooms():
                 ),
         "Shrine Of Celebration" : Room(
         "Shrine Of Celebration",
-        ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE"],
+        ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE","CHEST","POTION"],
         {"W": "Really Expensive House",
             "S": "Eido Central Estate"},
             ["Sashimi Master","Sashimi Master"]
             ),
         "Crimson Needleworks" : Room(
             "Crimson Needleworks",
-            ["BURNT WOOD","NEEDLE","NEEDLE","ROCK","STRING","STRING","FISH"],
+            ["BURNT WOOD","NEEDLE","NEEDLE","ROCK","STRING","STRING","FISH","NEEDLE","CHEST","PIECE OF CRIMSON CLOTHING","PIECE OF CRIMSON CLOTHING"],
             {"W": "Graveyard Of Dead Heroes",
              "NE": "Oscar's Spot",
              "N": "Shrine Smelling Like Burnt Roses"},
@@ -157,62 +157,65 @@ def return_rooms():
                 ),
         "Path With A Flower" : Room(
             "Path With A Flower",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["GOLDEN DANDELION", "GOLDEN DANDELION", "FRESH GRASS","ROCK",],
             {"N": "Fox Shrine",
-             "S": "Large Opening"}
+             "S": "Large Opening"},
+             ["Stone Man","Stone Man"]
                 ),
         "Lush Cave" : Room(
             "Lush Cave",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["FRESH GRASS", "FRESH GRASS", "SAND","GOLDEN DANDELION","POTION","POTION"],
             {"N": "Small Path",
              "S": "Cave With Water Dripping"},
-             ["Oboromaru, The Overgrown"]
+             ["Oboromaru, The Master"]
                 ),
         "South Path" : Room(
             "South Path",
-            ["COPPER", "PEBBLE", "COPPER","ROCK",],
+            ["COPPER", "PEBBLE", "COPPER","ROCK","POTION"],
             {"N": "Howling Cavern",
              "S": "Shrine Smelling Like Burnt Roses"},
              ["Stone Man","Lonesome Cave Diver","Lonesome Cave Diver"]
                 ),
         "Large Opening" : Room(
             "Large Opening",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["FRESH GRASS", "ROCK", "COPPER","ROCK","COPPER","POTION"],
             {"E": "Cave With Water Dripping",
              "N": "Path With A Flower"},
              ["Rock Golem","Rock Golem","Rock Golem"]
                 ),
         "Small Path" : Room(
             "Small Path",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["PEBBLE", "FRESH GRASS", "COPPER","POTION",],
             {"E": "Howling Cavern",
                 "W": "Fox Shrine",
-                "S": "Lush Cave"}
+                "S": "Lush Cave"},
+                ["Rock Golem","Stone Man"]
                 ),
         "Hope Shrine" : Room(
             "Hope Shrine",
-            ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE"],
+            ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE","CHEST"],
             {"WS": "Eido",
                 "E": "Really Expensive House"}
                 ),
         "Cave With Water Dripping" : Room(
             "Cave With Water Dripping",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["PEBBLE", "FRESH GRASS", "COPPER","ROCK",],
             {"W": "Large Opening",
              "N": "Lush Cave",
              "S": "Graveyard Of Dead Heroes",
-             "E": "Shrine Smelling Like Burnt Roses"}
+             "E": "Shrine Smelling Like Burnt Roses"},
+             ["Ox Of The Crimson Moon","Ox Of The Crimson Moon"]
                 ),
         "Oscar's Spot" : Room(
             "Oscar's Spot",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["CHEST", "PEBBLE", "COPPER","ROCK","CLAWS","CLAWS"],
             {"W": "Shrine Smelling Like Burnt Roses",
              "SW":"Crimson Needleworks"},
              ["Sir Oscar the III"]
                 ),
         "Graveyard Of Dead Heroes" : Room(
             "Graveyard Of Dead Heroes",
-            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            ["PEBBLE", "PEBBLE", "COPPER","CHEST","PIECE OF CRIMSON CLOTHING"],
             {"E": "Crimson Needleworks",
                 "N": "Cave With Water Dripping"},
             ["Wara Wayami, Osoroshimono"]
@@ -220,7 +223,7 @@ def return_rooms():
         "Shrine Smelling Like Burnt Roses" : Room(
             "Shrine Smelling Like Burnt Roses",
             ["TALISMAN","INCENSE","INCENSE","INCENSE",
-                "PUZZLE","ASHES","ASHES","PUZZLE"],
+                "PUZZLE","ASHES","ASHES","PUZZLE","PIECE OF CRIMSON CLOTHING"],
             {"N": "South Path",
                 "S": "Crimson Needleworks",
                 "W": "Cave With Water Dripping",
@@ -236,9 +239,9 @@ def return_rooms():
                 ),
         "Tranquil Shore" : Room(
             "Tranquil Shore",
-            ["SAND", "SAND","ASHES", "SAND","BROKEN OAR","SHARD OF MEMORY"],
+            ["SAND","SHARD OF MEMORY"],
             {"E": "Spawnpoint"},
-            ["Dawn, Shadow of Oneself"]#remove the spawnpoint after
+            ["Dawn, Shadow of Oneself"]#remove the spawnpoint after(actually we dont need to cuz the game just ends)
                 )                  
     }
     return rooms
