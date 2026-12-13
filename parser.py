@@ -63,7 +63,21 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 itemname += command_list[i+1]
                             else:
                                 itemname += f" {command_list[i+1]}"
-                        if itemname in currentRoom.contents:
+                        print(itemname+"yeah")
+                        if itemname == "ALL":
+                            roomHasPuzzle = False
+                            if "PUZZLE" in currentRoom.contents:
+                                roomHasPuzzle = True
+                            if len(currentRoom.contents) > 0:
+                                self.player.inventory = self.player.inventory + currentRoom.contents
+                                currentRoom.contents = []
+                                if roomHasPuzzle:
+                                    self.player.inventory.remove("PUZZLE")
+                                    currentRoom.contents = ["PUZZLE"]
+                                print("Got all items! Check your INVENTORY")
+                            elif (roomHasPuzzle and (len(currentRoom.contents) == 1)) or (len(currentRoom.contents) == 0):
+                                print("You tried getting everything...\nBut there was nothing to get.")
+                        elif itemname in currentRoom.contents:
                             if itemname == "PUZZLE":
                                 print("Don't GET PUZZLEs, SOLVE them.")
                             else:
@@ -136,7 +150,7 @@ COMMAND NAMES: WALK, SCOUT, SOLVE, GET, USE, INVENTORY, GO, HELP
 WALK - Walk around the area you're currently in.
 SCOUT - SCOUTs for enemies in the room.
 SOLVE - If you find a PUZZLE on a WALK, SOLVE it with this for a reward.
-GET [ITEM] - GET the named ITEM from the room in your inventory.
+GET [ITEM/ALL] - GET the named ITEM or ALL of the items from the room in your inventory.
 USE [ITEM] - USE the named ITEM from your inventory.
 STATS - Display your battle stats (vitality, strength etc.)
 INVENTORY - Display your items
@@ -154,7 +168,7 @@ HELP - Display this list of commands
                             case "SOLVE":
                                 print("SOLVE - If there's a PUZZLE in your room, SOLVEs it")
                             case "GET":
-                                print("GET [ITEM] - GET the named ITEM from the room in your inventory.")
+                                print("GET [ITEM/ALL] - GET the named ITEM from the room in your inventory. If it's GET ALL, all the items in the room are transferred to the player inventory.")
                             case "USE":
                                 print("USE [ITEM] - USE the named ITEM for a stat boost. If it's a chest, get a random new item instead.")
                             case "STATS":
