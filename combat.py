@@ -7,7 +7,7 @@ UNRUNNABLES = [
     "Dirk, de Zachte Vuist",
     "Si-a-circil",
     "Vendetta,The Lonesome Tailor",
-    "Vinelad, The Overgrown",
+    "Oboromaru, The Overgrown",
     "Sir Oscar the III",
     "Menzai, the Teacher",
 ]
@@ -44,7 +44,7 @@ def return_enemy(name):
         "Lonesome Cave Diver": {"hp": 15, "str": 1},
         "Mountain GOAT": {"hp": 24,"str": 3},
         "Vendetta,The Lonesome Tailor": {"hp":35, "str": 5},
-        "Vinelad, The Overgrown": {"hp":32, "str": 3},
+        "Oboromaru, The Overgrown": {"hp":32, "str": 3},
         
 
         #Tung Town regular enemies

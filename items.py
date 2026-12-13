@@ -101,7 +101,11 @@ ITEMS = {
     "DUALITY": {
             "vit": 1.3,
             "str": -0.5
-        }
+        },
+    "VERITY": {
+        "int": 3,
+        "vit":-1
+    }
 }
 
 def applyStat(player, item):

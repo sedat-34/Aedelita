@@ -7,7 +7,8 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
-             "E": "Eido"},
+             "E": "Eido",
+             "A": "Tranquil Shore"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
@@ -165,7 +166,7 @@ def return_rooms():
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
             {"N": "Small Path",
              "S": "Cave With Water Dripping"},
-             ["Vinelad, The Overgrown"]
+             ["Oboromaru, The Overgrown"]
                 ),
         "South Path" : Room(
             "South Path",
