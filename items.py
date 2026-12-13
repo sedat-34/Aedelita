@@ -125,8 +125,11 @@ def useItem(player, item):
         item = itemlist[randomId]
         player.inventory.append(item)
         player.inventory.remove("CHEST")
+        print(f"You found {item}!")
     elif item == "PUZZLE":
         print("This PUZZLE shouldn't be in your inventory.")
         player.inventory.remove("PUZZLE")
+    elif item == "POTION":
+        print("Potions must be used in fights.")
     else:
         applyStat(player, item)

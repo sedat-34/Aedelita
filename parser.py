@@ -65,18 +65,13 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 itemname += f" {command_list[i+1]}"
                         print(itemname+"yeah")
                         if itemname == "ALL":
-                            roomHasPuzzle = False
-                            if "PUZZLE" in currentRoom.contents:
-                                roomHasPuzzle = True
-                            if len(currentRoom.contents) > 0:
-                                self.player.inventory = self.player.inventory + currentRoom.contents
-                                currentRoom.contents = []
-                                if roomHasPuzzle:
-                                    self.player.inventory.remove("PUZZLE")
-                                    currentRoom.contents = ["PUZZLE"]
+                            loot = [i for i in currentRoom.contents if i != "PUZZLE"]
+                            if loot:
+                                self.player.inventory += loot
+                                currentRoom.contents = [i for i in currentRoom.contents if i == "PUZZLE"]
                                 print("Got all items! Check your INVENTORY")
-                            elif (roomHasPuzzle and (len(currentRoom.contents) == 1)) or (len(currentRoom.contents) == 0):
-                                print("You tried getting everything...\nBut there was nothing to get.")
+                            else:
+                                print("You tried GETting everything...\nBut there was nothing left to get.")
                         elif itemname in currentRoom.contents:
                             if itemname == "PUZZLE":
                                 print("Don't GET PUZZLEs, SOLVE them.")
