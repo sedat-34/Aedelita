@@ -30,7 +30,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                         rand = random.randint(1,5)#%20 encounter ihtimali
                         if rand >= 5:
                             enemy = currentRoom.enemies[random.randint(0, len(currentRoom.enemies) - 1)]
-                            success = combat.start_fight(self.player, combat.return_enemy(enemy))
+                            success = combat.start_fight(self.player, combat.return_enemy(enemy, self.currentRoomKey))
                             if success == "VICTORY":
                                 currentRoom.enemies.remove(enemy)
 
@@ -119,7 +119,7 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                             if BossEventsObj.checkBossroom(self.currentRoomKey):#Check if the current room is a boss room).
                                 dictatedEnemy = BossEventsObj.bossroomDict[self.currentRoomKey] #Boss' name as a string
                                 if dictatedEnemy in self.currentRoom.enemies:
-                                    success = combat.start_fight(self.player, combat.return_enemy(dictatedEnemy))
+                                    success = combat.start_fight(self.player, combat.return_enemy(dictatedEnemy, self.currentRoomKey))
                                     if success == "VICTORY" or success == "ESCAPED":
                                         self.currentRoom.enemies.remove(dictatedEnemy)
                                         BossEventsObj.bossroomDict.pop(self.currentRoomKey)

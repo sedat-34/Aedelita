@@ -14,7 +14,44 @@ UNRUNNABLES = [
     "Menzai, the Teacher",
 ]
 
-def return_enemy(name):
+ROOM_SCALE = {
+    #room: (HP multiplier, STR multiplier). Every enemy in a room gets the same multipliers,
+    #so enemies keep their original strength relative to each other inside each room.
+    "Dirt Path": (1.8, 1.4),
+    "Grass Path": (1.8, 1.4),
+    "Path Leading To A Town": (1.8, 1.4),
+    "Small Path": (1.8, 1.4),
+    "South Path": (1.8, 1.4),
+    "Busy Dojo": (1.85, 1.47),
+    "Lush Cave": (2.02, 1.53),
+    "Really Expensive House": (2.2, 1.6),
+    "Sand Garden": (2.2, 1.6),
+    "Shrine Smelling Like Burnt Roses": (2.2, 1.6),
+    "Small Hut": (2.2, 1.6),
+    "Tung Shrine": (2.2, 1.6),
+    "Big Hut": (2.6, 1.8),
+    "Cave With Water Dripping": (2.6, 1.8),
+    "Crimson Needleworks": (2.18, 1.65),
+    "Maru Shrine": (2.6, 1.8),
+    "Oscar's Spot": (2.52, 1.77),
+    "Path With A Flower": (2.6, 1.8),
+    "Serpent's Residence": (1.79, 1.5),
+    "Shrine Of Celebration": (2.6, 1.8),
+    "Chieftain's Office": (2.73, 1.91),
+    "Eido Central Estate": (1.5, 1.41),
+    "Graveyard Of Dead Heroes": (2.04, 1.65),
+    "Jade Shrine": (3.0, 2.0),
+    "Large Opening": (3.0, 2.0),
+    "Affordable House": (3.4, 2.2),
+    "Tranquil Shore": (3.71, 2.3),
+}
+
+def hit(strength):
+    return round(random.randint(1,5) * strength, 1)
+
+HEAL_FRACTION = 0.25#A POTION heals 25% of max HP (the original +5 HP was 25% of the 20 HP base)
+
+def return_enemy(name, room_key=None):
     ENEMIES = {
         #Final Boss
         "Dawn, Shadow of Oneself": {"hp": 60, "str": 8},
@@ -61,7 +98,8 @@ def return_enemy(name):
         #Regular enemyler adı geçen final mekanlara giden yolda encounterlanabilen enemyler.
     }
 
-    return {"name": name, "hp": ENEMIES[name]["hp"], "str": ENEMIES[name]["str"]}
+    hp_m, str_m = ROOM_SCALE.get(room_key, (1, 1))
+    return {"name": name, "hp": round(ENEMIES[name]["hp"] * hp_m), "str": round(ENEMIES[name]["str"] * str_m, 1)}
 
 def start_fight(playerchar, enemy):
     enemy_hp=enemy["hp"]
@@ -76,12 +114,12 @@ def start_fight(playerchar, enemy):
 
         if action== "ATTACK":
             dmg = playerchar.roll("str")
-            enemy_hp = enemy_hp - dmg
+            enemy_hp = round(enemy_hp - dmg, 1)
             print(f"You dealt {dmg} damage to {enemy["name"]} !")
 
             if enemy_hp > 0:
-                edmg = random.randint(1,5) * enemy["str"]
-                player_hp = player_hp - edmg
+                edmg = hit(enemy["str"])
+                player_hp = round(player_hp - edmg, 1)
                 print(f"{enemy["name"]} dealt {edmg} damage to you!")
         elif action == "INVENTORY":
             playerchar.print_inventory()
@@ -89,13 +127,13 @@ def start_fight(playerchar, enemy):
         elif action == "HEAL":
             if "POTION" in playerchar.inventory:
                 playerchar.inventory.remove("POTION")
-                player_hp = player_hp + 5
+                player_hp = round(player_hp + base_hp * HEAL_FRACTION, 1)
                 if player_hp > base_hp:
                     player_hp = base_hp
                 print(f"You used a POTION your HP is now {player_hp}")
 
-                edmg = random.randint(1,5) * enemy["str"]
-                player_hp = player_hp - edmg
+                edmg = hit(enemy["str"])
+                player_hp = round(player_hp - edmg, 1)
                 print(enemy["name"],"attacked while you healed for",edmg, "damage!")
             else:
                 print("You appear to be out of POTIONs")
@@ -111,8 +149,8 @@ def start_fight(playerchar, enemy):
                     print("You successfully escaped from", enemy["name"] + "!")
                     return "ESCAPED"
                 else:
-                    edmg = random.randint(1,5) * enemy["str"]
-                    player_hp = player_hp - edmg
+                    edmg = hit(enemy["str"])
+                    player_hp = round(player_hp - edmg, 1)
                     print(f"You failed to escape and {enemy["name"]} dealt {edmg} damage to you!")
 
         else:

@@ -1,5 +1,7 @@
 from random import randint
 
+ITEM_SCALE = 0.4#Every item gives 40% of its listed stats. Relative item values are unchanged.
+
 ITEMS = {
     "ASHES" : {
         "str": 1,
@@ -170,8 +172,8 @@ def applyStat(player, item):
         print("You tried to absorb the item...\nBut it was not defined.")
     else:
         for stat in ITEMS[item]:
-            player.battlestats[stat] += ITEMS[item][stat]
-            player.battlestats[stat] = max(player.battlestats[stat], 0)
+            player.battlestats[stat] += ITEMS[item][stat] * ITEM_SCALE
+            player.battlestats[stat] = round(max(player.battlestats[stat], 0), 2)
         print(f"Absorbed the {item}!\nCheck your upgraded STATS.")
     player.inventory.remove(item)
 

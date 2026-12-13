@@ -29,10 +29,18 @@ Berke Kıroğulları:
     * rooms storyline
     * enemy text
 * Enemy design
+* Raw balancing:
+    * Raw enemy and item properties
 
 Güney Berçem:
 * Combat System
 * Enemy/Boss definitions
 * Combat parser logic
+
+Claude:
+* Dynamic balancing:
+    * Item property scaler based on distance from start
+    * Strength and vitality modifier based on distance from start
+* Round stats cleanly
 
 (c) 2026 ALL RIGHTS RESERVED
