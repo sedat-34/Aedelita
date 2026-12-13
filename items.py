@@ -108,8 +108,8 @@ ITEMS = {
             "str": -2
         },
     "VERITY": {
-        "int": 3,
-        "vit":2
+        "int": 8,
+        "vit":4
     },
     "CLOTHING":{
         "vit": 1
@@ -155,15 +155,15 @@ ITEMS = {
         "vit":2
     },
     "CLAWS":{
-        "str":2
+        "str":4
     },
     "DAWNBREAK":{
-        "str":3,
-        "vit":3
-    },
+        "str":8,
+        "vit":8
+        },
     "SUNDOWN":{
-        "str":-3,
-        "vit":-3
+        "str":-8,
+        "vit":-8
     }
 }
 
