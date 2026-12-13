@@ -1,6 +1,6 @@
 import random
 
-import sys
+from sys import exit
 
 UNRUNNABLES = [
     "Dawn, Shadow of Oneself", 
@@ -122,9 +122,8 @@ def start_fight(playerchar, enemy):
             if enemy["name"] == "Dawn, Shadow of Oneself":
                 input("Hah, if I would've known all the others before me were this weak... ")
                 input("I might've gone easy on you.")
-                sys.exit()
             print("Game over... YOU LOSE.")
-            sys.exit()
+            exit()
     print(f"You defeated {enemy["name"]}!")
     if enemy["name"] == "Dawn, Shadow of Oneself":
         input("If I'm defeated then...")
@@ -132,4 +131,5 @@ def start_fight(playerchar, enemy):
         input("Thus the world was covered darkness...")
         print("GAME OVER: YOU WIN!")
         print("See README.md for feature credits")     
+        exit()
     return "VICTORY"
