@@ -2,7 +2,8 @@ class StoryReader:
     def __init__(self):
         self.storyArray = [""]
         self.storylineEvents = {
-            "Spawnpoint": {"start": 0, "end": 7},#Bulunduğu satır - 1 (İlk satır 0, 2. satır 1, ve benzeri).
+            "Spawnpoint": {"start": 0, "end": 7},
+            "Crimson Needleworks": {"start":12, "end": 13},
         }
         with open("storyline.txt") as f:
             self.storyArray = f.read().strip().splitlines()

@@ -98,6 +98,10 @@ ITEMS = {
     "PEBBLE" : {
         "str": 1,
     },
+    "DUALITY": {
+            "vit": 1.3,
+            "str": -0.5
+        }
 }
 
 def applyStat(player, item):

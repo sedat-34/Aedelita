@@ -3,16 +3,15 @@ def return_rooms():
     rooms = {
         "Spawnpoint" : Room(
             "Spawnpoint", 
-            ["PIRATETOKEN",
-            "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
-             "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
+            ["ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
+             "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
              "E": "Eido"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
-            ["GOLDEN TETO", "GOLDEN TETO", "STICK","STICK"],
+            ["STICK","STICK","BAT","GOLDEN DANDELION"],
             {"S": "Spawnpoint",
              "N": "Dirt Path",
              "NE": "Grass Path"},
