@@ -141,12 +141,12 @@ def return_rooms():
              ["Poor Fisherman"]
                 ),
         "Shrine Of Celebration" : Room(
-                    "Shrine Of Celebration",
-                    ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE"],
-                    {"W": "Really Expensive House",
-                     "S": "Eido Central Estate"},
-                     ["Sashimi Master","Sashimi Master"]
-                        ),
+        "Shrine Of Celebration",
+        ["TALISMAN","PUZZLE","INCENSE","INCENSE","INCENSE"],
+        {"W": "Really Expensive House",
+            "S": "Eido Central Estate"},
+            ["Sashimi Master","Sashimi Master"]
+            ),
         "Crimson Needleworks" : Room(
             "Crimson Needleworks",
             ["BURNT WOOD","NEEDLE","NEEDLE","ROCK","STRING","STRING","FISH"],
@@ -183,18 +183,18 @@ def return_rooms():
              ["Rock Golem","Rock Golem","Rock Golem"]
                 ),
         "Small Path" : Room(
-                    "Small Path",
-                    ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-                    {"E": "Howling Cavern",
-                     "W": "Fox Shrine",
-                     "S": "Lush Cave"}
-                        ),
+            "Small Path",
+            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            {"E": "Howling Cavern",
+                "W": "Fox Shrine",
+                "S": "Lush Cave"}
+                ),
         "Hope Shrine" : Room(
-                    "Hope Shrine",
-                    ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE"],
-                    {"WS": "Eido",
-                     "E": "Really Expensive House"}
-                        ),
+            "Hope Shrine",
+            ["TALISMAN","INCENSE","PUZZLE","INCENSE","INCENSE"],
+            {"WS": "Eido",
+                "E": "Really Expensive House"}
+                ),
         "Cave With Water Dripping" : Room(
             "Cave With Water Dripping",
             ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
@@ -211,34 +211,34 @@ def return_rooms():
              ["Sir Oscar the III"]
                 ),
         "Graveyard Of Dead Heroes" : Room(
-                    "Graveyard Of Dead Heroes",
-                    ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
-                    {"E": "Crimson Needleworks",
-                     "N": "Cave With Water Dripping"},
-                    ["Wara Wayami, Osoroshimono"]
-                        ),
+            "Graveyard Of Dead Heroes",
+            ["PEBBLE", "PEBBLE", "COPPER","ROCK",],
+            {"E": "Crimson Needleworks",
+                "N": "Cave With Water Dripping"},
+            ["Wara Wayami, Osoroshimono"]
+                ),
         "Shrine Smelling Like Burnt Roses" : Room(
-                    "Shrine Smelling Like Burnt Roses",
-                    ["TALISMAN","INCENSE","INCENSE","INCENSE",
-                     "PUZZLE","ASHES","ASHES","PUZZLE"],
-                    {"N": "South Path",
-                     "S": "Crimson Needleworks",
-                     "W": "Cave With Water Dripping",
-                     "E":"Oscar's Spot"},
-                     ["Mountain GOAT","Stone Man"]
-                        ),
+            "Shrine Smelling Like Burnt Roses",
+            ["TALISMAN","INCENSE","INCENSE","INCENSE",
+                "PUZZLE","ASHES","ASHES","PUZZLE"],
+            {"N": "South Path",
+                "S": "Crimson Needleworks",
+                "W": "Cave With Water Dripping",
+                "E":"Oscar's Spot"},
+                ["Mountain GOAT","Stone Man"]
+                ),
         "Fox Shrine" : Room(
-                    "Fox Shrine",
-                    ["TALISMAN","INCENSE","INCENSE","INCENSE",
-                     "PUZZLE"],
-                    {"S": "Path With A Flower",
-                     "E": "Small Path"}
-                        ),
+            "Fox Shrine",
+            ["TALISMAN","INCENSE","INCENSE","INCENSE",
+                "PUZZLE"],
+            {"S": "Path With A Flower",
+                "E": "Small Path"}
+                ),
         "Tranquil Shore" : Room(
-                    "Tranquil Shore",
-                    ["SAND", "SAND","ASHES", "SAND","BROKEN OAR","SHARD OF MEMORY"],
-                    {"E": "Spawnpoint"},
-                    ["Dawn, Shadow of Oneself"]#remove the spawnpoint after
-                        )                  
+            "Tranquil Shore",
+            ["SAND", "SAND","ASHES", "SAND","BROKEN OAR","SHARD OF MEMORY"],
+            {"E": "Spawnpoint"},
+            ["Dawn, Shadow of Oneself"]#remove the spawnpoint after
+                )                  
     }
     return rooms
