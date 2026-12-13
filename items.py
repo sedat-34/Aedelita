@@ -1,3 +1,5 @@
+from random import randint
+
 ITEMS = {
     "ASHES" : {
         "str": 1,
@@ -110,7 +112,10 @@ def applyStat(player, item):
 
 def useItem(player, item):
     if item == "CHEST":
-        print("We didn't quite add CHESTs yet.")
+        randomId = randint(0, len(ITEMS)-1)
+        itemlist = list(ITEMS.keys())
+        item = itemlist[randomId]
+        player.inventory.append(item)
         player.inventory.remove("CHEST")
     elif item == "PUZZLE":
         print("This PUZZLE shouldn't be in your inventory.")

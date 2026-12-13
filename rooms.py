@@ -8,16 +8,7 @@ def return_rooms():
              "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
             {"N": "TUNG TOWN",
              "S": "Howling Cavern",
-             "E": "Eido",
-             "TEST": "TestRoom"},
-             ),
-        "TestRoom" : Room(
-            "TestRoom", 
-            ["PIRATETOKEN",
-            "ASHES","PUZZLE","ASHES","ASHES","BURNT WOOD",
-             "BURNT WOOD","BROKEN HILT","ARROW HEAD","ARROW HEAD","ROCK","ROCK","BROKEN HILT"],
-             {"UNTEST": "Spawnpoint"},
-             ["Si-a-circil",],
+             "E": "Eido"},
              ),
         "TUNG TOWN" : Room(
             "TUNG TOWN",
