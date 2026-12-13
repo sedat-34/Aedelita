@@ -18,7 +18,8 @@ Sedat Arıtürk:
     * Tying random combat encounters to the parser
 * Player logic
 * Item logic and behavior
-* Game Events logic (Unavoidable boss encounters, )
+* Game Events logic (Unavoidable boss encounters, narration, etc logic)
+* Game Over win and loss logic
 
 Berke Kıroğulları:
 * Stat system

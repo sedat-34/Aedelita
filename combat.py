@@ -1,5 +1,7 @@
 import random
 
+from sys import exit
+
 UNRUNNABLES = [
     "Dawn, Shadow of Oneself", 
     "Khan Ye, Ruler of Humanity",
@@ -7,7 +9,7 @@ UNRUNNABLES = [
     "Dirk, de Zachte Vuist",
     "Si-a-circil",
     "Vendetta,The Lonesome Tailor",
-    "Vinelad, The Overgrown",
+    "Oboromaru",
     "Sir Oscar the III",
     "Menzai, the Teacher",
 ]
@@ -44,7 +46,7 @@ def return_enemy(name):
         "Lonesome Cave Diver": {"hp": 15, "str": 1},
         "Mountain GOAT": {"hp": 24,"str": 3},
         "Vendetta,The Lonesome Tailor": {"hp":35, "str": 5},
-        "Vinelad, The Overgrown": {"hp":32, "str": 3},
+        "Oboromaru": {"hp":32, "str": 3},
         
 
         #Tung Town regular enemies
@@ -117,6 +119,17 @@ def start_fight(playerchar, enemy):
 
         if player_hp <= 0:
             print(f"You have been defeated by {enemy["name"]}!")
-            return "DEFEATED"
-    print(f"You defeated {enemy["name"]}!")        
+            if enemy["name"] == "Dawn, Shadow of Oneself":
+                input("Hah, if I would've known all the others before me were this weak... ")
+                input("I might've gone easy on you.")
+                exit()
+            print("Game over... YOU LOSE.")
+            exit()
+    print(f"You defeated {enemy["name"]}!")
+    if enemy["name"] == "Dawn, Shadow of Oneself":
+        input("If I'm defeated then...")
+        input("I have failed as the last protector of humanity...")
+        input("Thus the world was covered darkness...")
+        print("GAME OVER: YOU WIN!")
+        print("See README.md for feature credits")     
     return "VICTORY"
