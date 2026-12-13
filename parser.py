@@ -63,7 +63,6 @@ class Parser: #Oyuncunun bulunduğu odayla etkileşimi,
                                 itemname += command_list[i+1]
                             else:
                                 itemname += f" {command_list[i+1]}"
-                        print(itemname+"yeah")
                         if itemname == "ALL":
                             loot = [i for i in currentRoom.contents if i != "PUZZLE"]
                             if loot:
