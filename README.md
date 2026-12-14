@@ -31,6 +31,7 @@ Berke Kıroğulları:
 * Enemy design
 * Raw balancing:
     * Raw enemy and item properties
+* Manual playtesting
 
 Güney Berçem:
 * Combat System
@@ -42,5 +43,6 @@ Claude:
     * Item property scaler based on distance from start
     * Strength and vitality modifier based on distance from start
 * Round stats cleanly
+* Automated playtesting
 
 (c) 2026 ALL RIGHTS RESERVED
