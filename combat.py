@@ -166,7 +166,7 @@ def start_fight(playerchar, enemy):
     if enemy["name"] == "Dawn, Shadow of Oneself":
         input("If I'm defeated then...")
         input("I have failed as the last protector of humanity...")
-        input("Thus the world was covered darkness...")
+        input("Thus the world was covered in darkness...")
         input("GAME OVER: YOU WIN!")
         input("See README.md for feature credits")     
         exit()
