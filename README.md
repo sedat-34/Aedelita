@@ -1,4 +1,4 @@
-# cse101-termproject
+# Aedelita
 
 By Sedat Arıtürk, Berke Kıroğulları and Güney Berçem 
 
